@@ -46,6 +46,7 @@ class Pm5FieldView extends WatchUi.DataField {
     private var _lastStrokeRx = 0;
     private var _power = 0.0f;
     private var _lastPowerRx = 0;
+    private var _pageStartedAt = 0;
 
     // Running sums for session averages (only while the activity timer runs)
     private var _running = false;
@@ -60,6 +61,7 @@ class Pm5FieldView extends WatchUi.DataField {
 
     function initialize() {
         DataField.initialize();
+        _pageStartedAt = System.getTimer();
 
         var rec = FitContributor.MESG_TYPE_RECORD;
         var ses = FitContributor.MESG_TYPE_SESSION;
@@ -205,17 +207,29 @@ class Pm5FieldView extends WatchUi.DataField {
 
         var w = dc.getWidth();
         var h = dc.getHeight();
-        var line1;
-        var line2;
+        var line1 = "-- no erg --";
+        var line2 = "";
         if (fresh(_lastRx, 3000)) {
-            line1 = _spm.format("%.0f") + " spm   " + _pace.format("%.1f") + " s/500m";
-            line2 = _distM.format("%.0f") + " m   DF " + _dragFactor.format("%.0f");
-            if (fresh(_lastRx, 3000)) {
-                line2 = line2 + "   " + _estimatedPower.format("%.0f") + " W est";
+            var page = (((System.getTimer() - _pageStartedAt) / 5000).toNumber()) % 6;
+            if (page == 0) {
+                line1 = "RATE " + _spm.format("%.0f") + " spm";
+                line2 = "PACE " + _pace.format("%.1f") + " s/500m";
+            } else if (page == 1) {
+                line1 = "DIST " + _distM.format("%.0f") + " m";
+                line2 = "DRAG " + _dragFactor.format("%.0f");
+            } else if (page == 2) {
+                line1 = fresh(_lastPowerRx, 5000) ? "POWER " + _power.format("%.0f") + " W" : "POWER --";
+                line2 = "EST. POWER " + _estimatedPower.format("%.0f") + " W";
+            } else if (page == 3) {
+                line1 = fresh(_lastStrokeRx, 5000) ? "DRIVE " + _driveLen.format("%.2f") + " m" : "DRIVE --";
+                line2 = fresh(_lastStrokeRx, 5000) ? "TIME " + _driveTime.format("%.2f") + " s" : "TIME --";
+            } else if (page == 4) {
+                line1 = fresh(_lastStrokeRx, 5000) ? "PEAK " + _peakN.format("%.0f") + " N" : "PEAK --";
+                line2 = fresh(_lastStrokeRx, 5000) ? "AVG " + _avgN.format("%.0f") + " N" : "AVG --";
+            } else {
+                line1 = fresh(_lastStrokeRx, 5000) ? "WORK " + _workJ.format("%.1f") + " J" : "WORK --";
+                line2 = fresh(_lastStrokeRx, 5000) ? "STROKES " + _count.format("%.0f") : "STROKES --";
             }
-        } else {
-            line1 = "-- no erg --";
-            line2 = "";
         }
 
         var just = Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER;
