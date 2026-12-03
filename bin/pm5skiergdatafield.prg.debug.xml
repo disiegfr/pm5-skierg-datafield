@@ -1,0 +1,549 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<debugInfo>
+    <manifest filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/manifest.xml"/>
+    <pcToLineNum>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="1" lineNum="8" parent="globals/Pm5FieldView" pc="268435460" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="2" lineNum="27" parent="globals/Pm5Delegate" pc="268435472" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/bin/gen/006-B4257-00/source/Rez.mcgen" id="3" lineNum="7" parent="globals/Rez" pc="268435484" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="4" lineNum="6" parent="globals/Pm5FieldApp" pc="268435504" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="5" lineNum="88" parent="globals/Pm5FieldView" pc="268435516" symbol="onErgData"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="5" lineNum="89" parent="globals/Pm5FieldView" pc="268435519" symbol="onErgData"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="5" lineNum="89" parent="globals/Pm5FieldView" pc="268435525" symbol="onErgData"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="5" lineNum="90" parent="globals/Pm5FieldView" pc="268435537" symbol="onErgData"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="5" lineNum="91" parent="globals/Pm5FieldView" pc="268435543" symbol="onErgData"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="5" lineNum="92" parent="globals/Pm5FieldView" pc="268435552" symbol="onErgData"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="5" lineNum="93" parent="globals/Pm5FieldView" pc="268435559" symbol="onErgData"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="5" lineNum="94" parent="globals/Pm5FieldView" pc="268435569" symbol="onErgData"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="5" lineNum="96" parent="globals/Pm5FieldView" pc="268435593" symbol="onErgData"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="5" lineNum="99" parent="globals/Pm5FieldView" pc="268435604" symbol="onErgData"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="5" lineNum="99" parent="globals/Pm5FieldView" pc="268435610" symbol="onErgData"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="5" lineNum="100" parent="globals/Pm5FieldView" pc="268435622" symbol="onErgData"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="5" lineNum="100" parent="globals/Pm5FieldView" pc="268435628" symbol="onErgData"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="5" lineNum="101" parent="globals/Pm5FieldView" pc="268435640" symbol="onErgData"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="6" lineNum="146" parent="globals/Pm5FieldView" pc="268435658" symbol="compute"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="6" lineNum="147" parent="globals/Pm5FieldView" pc="268435661" symbol="compute"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="6" lineNum="148" parent="globals/Pm5FieldView" pc="268435682" symbol="compute"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="6" lineNum="149" parent="globals/Pm5FieldView" pc="268435696" symbol="compute"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="6" lineNum="150" parent="globals/Pm5FieldView" pc="268435704" symbol="compute"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="6" lineNum="151" parent="globals/Pm5FieldView" pc="268435712" symbol="compute"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="6" lineNum="152" parent="globals/Pm5FieldView" pc="268435724" symbol="compute"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="6" lineNum="153" parent="globals/Pm5FieldView" pc="268435732" symbol="compute"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="6" lineNum="154" parent="globals/Pm5FieldView" pc="268435740" symbol="compute"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="6" lineNum="155" parent="globals/Pm5FieldView" pc="268435748" symbol="compute"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="6" lineNum="156" parent="globals/Pm5FieldView" pc="268435756" symbol="compute"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="6" lineNum="158" parent="globals/Pm5FieldView" pc="268435767" symbol="compute"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="6" lineNum="161" parent="globals/Pm5FieldView" pc="268435776" symbol="compute"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="6" lineNum="162" parent="globals/Pm5FieldView" pc="268435795" symbol="compute"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="6" lineNum="163" parent="globals/Pm5FieldView" pc="268435814" symbol="compute"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="6" lineNum="164" parent="globals/Pm5FieldView" pc="268435833" symbol="compute"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="6" lineNum="165" parent="globals/Pm5FieldView" pc="268435852" symbol="compute"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="6" lineNum="166" parent="globals/Pm5FieldView" pc="268435871" symbol="compute"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="6" lineNum="169" parent="globals/Pm5FieldView" pc="268435893" symbol="compute"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="6" lineNum="170" parent="globals/Pm5FieldView" pc="268435912" symbol="compute"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="6" lineNum="171" parent="globals/Pm5FieldView" pc="268435931" symbol="compute"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="6" lineNum="173" parent="globals/Pm5FieldView" pc="268435953" symbol="compute"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="6" lineNum="174" parent="globals/Pm5FieldView" pc="268435972" symbol="compute"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="6" lineNum="178" parent="globals/Pm5FieldView" pc="268435994" symbol="compute"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="6" lineNum="179" parent="globals/Pm5FieldView" pc="268436004" symbol="compute"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="6" lineNum="180" parent="globals/Pm5FieldView" pc="268436029" symbol="compute"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="6" lineNum="181" parent="globals/Pm5FieldView" pc="268436054" symbol="compute"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="6" lineNum="183" parent="globals/Pm5FieldView" pc="268436082" symbol="compute"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="6" lineNum="184" parent="globals/Pm5FieldView" pc="268436092" symbol="compute"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="6" lineNum="186" parent="globals/Pm5FieldView" pc="268436120" symbol="compute"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="7" lineNum="130" parent="globals/Pm5FieldView" pc="268436140" symbol="onStrokePower"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="7" lineNum="131" parent="globals/Pm5FieldView" pc="268436142" symbol="onStrokePower"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="7" lineNum="132" parent="globals/Pm5FieldView" pc="268436151" symbol="onStrokePower"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="7" lineNum="133" parent="globals/Pm5FieldView" pc="268436168" symbol="onStrokePower"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="7" lineNum="134" parent="globals/Pm5FieldView" pc="268436176" symbol="onStrokePower"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="7" lineNum="135" parent="globals/Pm5FieldView" pc="268436191" symbol="onStrokePower"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="8" lineNum="58" parent="globals/Pm5FieldView" pc="268436210" symbol="initialize"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="8" lineNum="59" parent="globals/Pm5FieldView" pc="268436213" symbol="initialize"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="8" lineNum="60" parent="globals/Pm5FieldView" pc="268436225" symbol="initialize"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="8" lineNum="62" parent="globals/Pm5FieldView" pc="268436242" symbol="initialize"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="8" lineNum="63" parent="globals/Pm5FieldView" pc="268436246" symbol="initialize"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="8" lineNum="64" parent="globals/Pm5FieldView" pc="268436250" symbol="initialize"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="8" lineNum="67" parent="globals/Pm5FieldView" pc="268436254" symbol="initialize"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="8" lineNum="68" parent="globals/Pm5FieldView" pc="268436301" symbol="initialize"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="8" lineNum="69" parent="globals/Pm5FieldView" pc="268436349" symbol="initialize"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="8" lineNum="70" parent="globals/Pm5FieldView" pc="268436397" symbol="initialize"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="8" lineNum="71" parent="globals/Pm5FieldView" pc="268436445" symbol="initialize"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="8" lineNum="72" parent="globals/Pm5FieldView" pc="268436493" symbol="initialize"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="8" lineNum="74" parent="globals/Pm5FieldView" pc="268436541" symbol="initialize"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="8" lineNum="75" parent="globals/Pm5FieldView" pc="268436589" symbol="initialize"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="8" lineNum="77" parent="globals/Pm5FieldView" pc="268436637" symbol="initialize"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="8" lineNum="78" parent="globals/Pm5FieldView" pc="268436685" symbol="initialize"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="8" lineNum="79" parent="globals/Pm5FieldView" pc="268436733" symbol="initialize"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="8" lineNum="80" parent="globals/Pm5FieldView" pc="268436781" symbol="initialize"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="8" lineNum="81" parent="globals/Pm5FieldView" pc="268436829" symbol="initialize"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="9" lineNum="141" parent="globals/Pm5FieldView" pc="268436878" symbol="&lt;globals/Pm5FieldView/&lt;&gt;fresh&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="9" lineNum="142" parent="globals/Pm5FieldView" pc="268436880" symbol="&lt;globals/Pm5FieldView/&lt;&gt;fresh&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="10" lineNum="105" parent="globals/Pm5FieldView" pc="268436897" symbol="onStroke"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="10" lineNum="106" parent="globals/Pm5FieldView" pc="268436900" symbol="onStroke"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="10" lineNum="107" parent="globals/Pm5FieldView" pc="268436909" symbol="onStroke"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="10" lineNum="108" parent="globals/Pm5FieldView" pc="268436918" symbol="onStroke"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="10" lineNum="109" parent="globals/Pm5FieldView" pc="268436927" symbol="onStroke"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="10" lineNum="110" parent="globals/Pm5FieldView" pc="268436936" symbol="onStroke"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="10" lineNum="111" parent="globals/Pm5FieldView" pc="268436945" symbol="onStroke"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="10" lineNum="114" parent="globals/Pm5FieldView" pc="268436962" symbol="onStroke"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="10" lineNum="115" parent="globals/Pm5FieldView" pc="268436981" symbol="onStroke"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="10" lineNum="116" parent="globals/Pm5FieldView" pc="268436991" symbol="onStroke"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="10" lineNum="117" parent="globals/Pm5FieldView" pc="268436998" symbol="onStroke"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="10" lineNum="119" parent="globals/Pm5FieldView" pc="268437005" symbol="onStroke"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="10" lineNum="120" parent="globals/Pm5FieldView" pc="268437020" symbol="onStroke"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="10" lineNum="121" parent="globals/Pm5FieldView" pc="268437035" symbol="onStroke"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="10" lineNum="122" parent="globals/Pm5FieldView" pc="268437050" symbol="onStroke"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="10" lineNum="123" parent="globals/Pm5FieldView" pc="268437065" symbol="onStroke"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="10" lineNum="125" parent="globals/Pm5FieldView" pc="268437083" symbol="onStroke"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="10" lineNum="126" parent="globals/Pm5FieldView" pc="268437092" symbol="onStroke"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="11" lineNum="189" parent="globals/Pm5FieldView" pc="268437102" symbol="onUpdate"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="11" lineNum="190" parent="globals/Pm5FieldView" pc="268437105" symbol="onUpdate"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="11" lineNum="191" parent="globals/Pm5FieldView" pc="268437113" symbol="onUpdate"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="11" lineNum="192" parent="globals/Pm5FieldView" pc="268437131" symbol="onUpdate"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="11" lineNum="193" parent="globals/Pm5FieldView" pc="268437145" symbol="onUpdate"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="11" lineNum="195" parent="globals/Pm5FieldView" pc="268437153" symbol="onUpdate"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="11" lineNum="196" parent="globals/Pm5FieldView" pc="268437162" symbol="onUpdate"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="11" lineNum="197" parent="globals/Pm5FieldView" pc="268437171" symbol="onUpdate"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="11" lineNum="198" parent="globals/Pm5FieldView" pc="268437178" symbol="onUpdate"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="11" lineNum="199" parent="globals/Pm5FieldView" pc="268437185" symbol="onUpdate"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="11" lineNum="200" parent="globals/Pm5FieldView" pc="268437204" symbol="onUpdate"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="11" lineNum="201" parent="globals/Pm5FieldView" pc="268437235" symbol="onUpdate"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="11" lineNum="202" parent="globals/Pm5FieldView" pc="268437242" symbol="onUpdate"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="11" lineNum="203" parent="globals/Pm5FieldView" pc="268437274" symbol="onUpdate"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="11" lineNum="204" parent="globals/Pm5FieldView" pc="268437309" symbol="onUpdate"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="11" lineNum="205" parent="globals/Pm5FieldView" pc="268437317" symbol="onUpdate"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="11" lineNum="206" parent="globals/Pm5FieldView" pc="268437349" symbol="onUpdate"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="11" lineNum="207" parent="globals/Pm5FieldView" pc="268437378" symbol="onUpdate"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="11" lineNum="208" parent="globals/Pm5FieldView" pc="268437386" symbol="onUpdate"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="11" lineNum="209" parent="globals/Pm5FieldView" pc="268437445" symbol="onUpdate"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="11" lineNum="210" parent="globals/Pm5FieldView" pc="268437480" symbol="onUpdate"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="11" lineNum="211" parent="globals/Pm5FieldView" pc="268437488" symbol="onUpdate"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="11" lineNum="212" parent="globals/Pm5FieldView" pc="268437547" symbol="onUpdate"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="11" lineNum="213" parent="globals/Pm5FieldView" pc="268437609" symbol="onUpdate"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="11" lineNum="214" parent="globals/Pm5FieldView" pc="268437617" symbol="onUpdate"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="11" lineNum="215" parent="globals/Pm5FieldView" pc="268437676" symbol="onUpdate"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="11" lineNum="217" parent="globals/Pm5FieldView" pc="268437738" symbol="onUpdate"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="11" lineNum="218" parent="globals/Pm5FieldView" pc="268437797" symbol="onUpdate"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="11" lineNum="222" parent="globals/Pm5FieldView" pc="268437853" symbol="onUpdate"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="11" lineNum="223" parent="globals/Pm5FieldView" pc="268437857" symbol="onUpdate"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" id="11" lineNum="224" parent="globals/Pm5FieldView" pc="268437886" symbol="onUpdate"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="12" lineNum="108" parent="globals/Pm5Delegate" pc="268437916" symbol="&lt;globals/Pm5Delegate/&lt;&gt;enableNext&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="12" lineNum="109" parent="globals/Pm5Delegate" pc="268437919" symbol="&lt;globals/Pm5Delegate/&lt;&gt;enableNext&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="12" lineNum="110" parent="globals/Pm5Delegate" pc="268437948" symbol="&lt;globals/Pm5Delegate/&lt;&gt;enableNext&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="12" lineNum="112" parent="globals/Pm5Delegate" pc="268437952" symbol="&lt;globals/Pm5Delegate/&lt;&gt;enableNext&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="12" lineNum="113" parent="globals/Pm5Delegate" pc="268437978" symbol="&lt;globals/Pm5Delegate/&lt;&gt;enableNext&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="12" lineNum="114" parent="globals/Pm5Delegate" pc="268437993" symbol="&lt;globals/Pm5Delegate/&lt;&gt;enableNext&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="12" lineNum="115" parent="globals/Pm5Delegate" pc="268438025" symbol="&lt;globals/Pm5Delegate/&lt;&gt;enableNext&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="12" lineNum="116" parent="globals/Pm5Delegate" pc="268438031" symbol="&lt;globals/Pm5Delegate/&lt;&gt;enableNext&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="12" lineNum="118" parent="globals/Pm5Delegate" pc="268438050" symbol="&lt;globals/Pm5Delegate/&lt;&gt;enableNext&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="13" lineNum="55" parent="globals/Pm5Delegate" pc="268438058" symbol="&lt;globals/Pm5Delegate/&lt;&gt;c2uuid&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="13" lineNum="56" parent="globals/Pm5Delegate" pc="268438060" symbol="&lt;globals/Pm5Delegate/&lt;&gt;c2uuid&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="14" lineNum="67" parent="globals/Pm5Delegate" pc="268438087" symbol="onProfileRegister"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="14" lineNum="68" parent="globals/Pm5Delegate" pc="268438089" symbol="onProfileRegister"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="14" lineNum="69" parent="globals/Pm5Delegate" pc="268438096" symbol="onProfileRegister"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="15" lineNum="174" parent="globals/Pm5Delegate" pc="268438115" symbol="&lt;globals/Pm5Delegate/&lt;&gt;parseStroke&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="15" lineNum="175" parent="globals/Pm5Delegate" pc="268438118" symbol="&lt;globals/Pm5Delegate/&lt;&gt;parseStroke&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="15" lineNum="175" parent="globals/Pm5Delegate" pc="268438131" symbol="&lt;globals/Pm5Delegate/&lt;&gt;parseStroke&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="15" lineNum="176" parent="globals/Pm5Delegate" pc="268438135" symbol="&lt;globals/Pm5Delegate/&lt;&gt;parseStroke&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="15" lineNum="177" parent="globals/Pm5Delegate" pc="268438148" symbol="&lt;globals/Pm5Delegate/&lt;&gt;parseStroke&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="15" lineNum="178" parent="globals/Pm5Delegate" pc="268438161" symbol="&lt;globals/Pm5Delegate/&lt;&gt;parseStroke&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="15" lineNum="179" parent="globals/Pm5Delegate" pc="268438181" symbol="&lt;globals/Pm5Delegate/&lt;&gt;parseStroke&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="15" lineNum="180" parent="globals/Pm5Delegate" pc="268438201" symbol="&lt;globals/Pm5Delegate/&lt;&gt;parseStroke&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="15" lineNum="181" parent="globals/Pm5Delegate" pc="268438221" symbol="&lt;globals/Pm5Delegate/&lt;&gt;parseStroke&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="15" lineNum="182" parent="globals/Pm5Delegate" pc="268438235" symbol="&lt;globals/Pm5Delegate/&lt;&gt;parseStroke&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="16" lineNum="187" parent="globals/Pm5Delegate" pc="268438262" symbol="&lt;globals/Pm5Delegate/&lt;&gt;parseStrokePower&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="16" lineNum="188" parent="globals/Pm5Delegate" pc="268438264" symbol="&lt;globals/Pm5Delegate/&lt;&gt;parseStrokePower&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="16" lineNum="188" parent="globals/Pm5Delegate" pc="268438277" symbol="&lt;globals/Pm5Delegate/&lt;&gt;parseStrokePower&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="16" lineNum="189" parent="globals/Pm5Delegate" pc="268438281" symbol="&lt;globals/Pm5Delegate/&lt;&gt;parseStrokePower&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="17" lineNum="140" parent="globals/Pm5Delegate" pc="268438314" symbol="&lt;globals/Pm5Delegate/&lt;&gt;u16&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="17" lineNum="141" parent="globals/Pm5Delegate" pc="268438316" symbol="&lt;globals/Pm5Delegate/&lt;&gt;u16&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="18" lineNum="59" parent="globals/Pm5Delegate" pc="268438334" symbol="registerProfile"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="18" lineNum="60" parent="globals/Pm5Delegate" pc="268438337" symbol="registerProfile"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="18" lineNum="61" parent="globals/Pm5Delegate" pc="268438341" symbol="registerProfile"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="18" lineNum="62" parent="globals/Pm5Delegate" pc="268438361" symbol="registerProfile"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="18" lineNum="64" parent="globals/Pm5Delegate" pc="268438423" symbol="registerProfile"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="19" lineNum="73" parent="globals/Pm5Delegate" pc="268438461" symbol="onScanResults"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="19" lineNum="74" parent="globals/Pm5Delegate" pc="268438464" symbol="onScanResults"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="19" lineNum="75" parent="globals/Pm5Delegate" pc="268438479" symbol="onScanResults"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="19" lineNum="76" parent="globals/Pm5Delegate" pc="268438507" symbol="onScanResults"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="19" lineNum="77" parent="globals/Pm5Delegate" pc="268438521" symbol="onScanResults"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="19" lineNum="78" parent="globals/Pm5Delegate" pc="268438537" symbol="onScanResults"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="19" lineNum="79" parent="globals/Pm5Delegate" pc="268438543" symbol="onScanResults"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="19" lineNum="81" parent="globals/Pm5Delegate" pc="268438561" symbol="onScanResults"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="20" lineNum="122" parent="globals/Pm5Delegate" pc="268438578" symbol="onCharacteristicChanged"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="20" lineNum="123" parent="globals/Pm5Delegate" pc="268438581" symbol="onCharacteristicChanged"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="20" lineNum="124" parent="globals/Pm5Delegate" pc="268438590" symbol="onCharacteristicChanged"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="20" lineNum="125" parent="globals/Pm5Delegate" pc="268438607" symbol="onCharacteristicChanged"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="20" lineNum="126" parent="globals/Pm5Delegate" pc="268438621" symbol="onCharacteristicChanged"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="20" lineNum="127" parent="globals/Pm5Delegate" pc="268438638" symbol="onCharacteristicChanged"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="20" lineNum="128" parent="globals/Pm5Delegate" pc="268438652" symbol="onCharacteristicChanged"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="20" lineNum="129" parent="globals/Pm5Delegate" pc="268438669" symbol="onCharacteristicChanged"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="20" lineNum="130" parent="globals/Pm5Delegate" pc="268438683" symbol="onCharacteristicChanged"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="20" lineNum="131" parent="globals/Pm5Delegate" pc="268438700" symbol="onCharacteristicChanged"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="21" lineNum="159" parent="globals/Pm5Delegate" pc="268438715" symbol="&lt;globals/Pm5Delegate/&lt;&gt;parseAdditional&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="21" lineNum="160" parent="globals/Pm5Delegate" pc="268438718" symbol="&lt;globals/Pm5Delegate/&lt;&gt;parseAdditional&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="21" lineNum="160" parent="globals/Pm5Delegate" pc="268438731" symbol="&lt;globals/Pm5Delegate/&lt;&gt;parseAdditional&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="21" lineNum="161" parent="globals/Pm5Delegate" pc="268438735" symbol="&lt;globals/Pm5Delegate/&lt;&gt;parseAdditional&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="21" lineNum="162" parent="globals/Pm5Delegate" pc="268438748" symbol="&lt;globals/Pm5Delegate/&lt;&gt;parseAdditional&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="21" lineNum="163" parent="globals/Pm5Delegate" pc="268438768" symbol="&lt;globals/Pm5Delegate/&lt;&gt;parseAdditional&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="21" lineNum="164" parent="globals/Pm5Delegate" pc="268438777" symbol="&lt;globals/Pm5Delegate/&lt;&gt;parseAdditional&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="21" lineNum="165" parent="globals/Pm5Delegate" pc="268438780" symbol="&lt;globals/Pm5Delegate/&lt;&gt;parseAdditional&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="21" lineNum="167" parent="globals/Pm5Delegate" pc="268438786" symbol="&lt;globals/Pm5Delegate/&lt;&gt;parseAdditional&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="22" lineNum="104" parent="globals/Pm5Delegate" pc="268438807" symbol="onDescriptorWrite"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="22" lineNum="105" parent="globals/Pm5Delegate" pc="268438809" symbol="onDescriptorWrite"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="23" lineNum="86" parent="globals/Pm5Delegate" pc="268438817" symbol="onConnectedStateChanged"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="23" lineNum="87" parent="globals/Pm5Delegate" pc="268438819" symbol="onConnectedStateChanged"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="23" lineNum="88" parent="globals/Pm5Delegate" pc="268438827" symbol="onConnectedStateChanged"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="23" lineNum="89" parent="globals/Pm5Delegate" pc="268438848" symbol="onConnectedStateChanged"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="23" lineNum="90" parent="globals/Pm5Delegate" pc="268438857" symbol="onConnectedStateChanged"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="23" lineNum="92" parent="globals/Pm5Delegate" pc="268438861" symbol="onConnectedStateChanged"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="23" lineNum="93" parent="globals/Pm5Delegate" pc="268438869" symbol="onConnectedStateChanged"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="23" lineNum="95" parent="globals/Pm5Delegate" pc="268438879" symbol="onConnectedStateChanged"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="23" lineNum="96" parent="globals/Pm5Delegate" pc="268438887" symbol="onConnectedStateChanged"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="23" lineNum="97" parent="globals/Pm5Delegate" pc="268438895" symbol="onConnectedStateChanged"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="23" lineNum="98" parent="globals/Pm5Delegate" pc="268438903" symbol="onConnectedStateChanged"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="24" lineNum="135" parent="globals/Pm5Delegate" pc="268438919" symbol="&lt;globals/Pm5Delegate/&lt;&gt;matches&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="24" lineNum="136" parent="globals/Pm5Delegate" pc="268438922" symbol="&lt;globals/Pm5Delegate/&lt;&gt;matches&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="24" lineNum="137" parent="globals/Pm5Delegate" pc="268438931" symbol="&lt;globals/Pm5Delegate/&lt;&gt;matches&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="25" lineNum="150" parent="globals/Pm5Delegate" pc="268438957" symbol="&lt;globals/Pm5Delegate/&lt;&gt;parseGeneral&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="25" lineNum="151" parent="globals/Pm5Delegate" pc="268438960" symbol="&lt;globals/Pm5Delegate/&lt;&gt;parseGeneral&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="25" lineNum="151" parent="globals/Pm5Delegate" pc="268438973" symbol="&lt;globals/Pm5Delegate/&lt;&gt;parseGeneral&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="25" lineNum="152" parent="globals/Pm5Delegate" pc="268438977" symbol="&lt;globals/Pm5Delegate/&lt;&gt;parseGeneral&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="25" lineNum="153" parent="globals/Pm5Delegate" pc="268438997" symbol="&lt;globals/Pm5Delegate/&lt;&gt;parseGeneral&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="25" lineNum="154" parent="globals/Pm5Delegate" pc="268439012" symbol="&lt;globals/Pm5Delegate/&lt;&gt;parseGeneral&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="26" lineNum="144" parent="globals/Pm5Delegate" pc="268439042" symbol="&lt;globals/Pm5Delegate/&lt;&gt;u24&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="26" lineNum="145" parent="globals/Pm5Delegate" pc="268439044" symbol="&lt;globals/Pm5Delegate/&lt;&gt;u24&gt;"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="27" lineNum="44" parent="globals/Pm5Delegate" pc="268439074" symbol="initialize"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="27" lineNum="45" parent="globals/Pm5Delegate" pc="268439076" symbol="initialize"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="27" lineNum="46" parent="globals/Pm5Delegate" pc="268439088" symbol="initialize"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="27" lineNum="47" parent="globals/Pm5Delegate" pc="268439097" symbol="initialize"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="27" lineNum="48" parent="globals/Pm5Delegate" pc="268439117" symbol="initialize"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="27" lineNum="49" parent="globals/Pm5Delegate" pc="268439137" symbol="initialize"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="27" lineNum="50" parent="globals/Pm5Delegate" pc="268439157" symbol="initialize"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="27" lineNum="51" parent="globals/Pm5Delegate" pc="268439177" symbol="initialize"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="27" lineNum="52" parent="globals/Pm5Delegate" pc="268439197" symbol="initialize"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="28" lineNum="12" parent="globals/Pm5FieldApp" pc="268439241" symbol="getInitialView"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="28" lineNum="13" parent="globals/Pm5FieldApp" pc="268439244" symbol="getInitialView"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="28" lineNum="14" parent="globals/Pm5FieldApp" pc="268439264" symbol="getInitialView"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="28" lineNum="15" parent="globals/Pm5FieldApp" pc="268439286" symbol="getInitialView"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="28" lineNum="16" parent="globals/Pm5FieldApp" pc="268439301" symbol="getInitialView"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="28" lineNum="17" parent="globals/Pm5FieldApp" pc="268439309" symbol="getInitialView"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="29" lineNum="8" parent="globals/Pm5FieldApp" pc="268439319" symbol="initialize"/>
+        <entry filename="/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldApp.mc" id="29" lineNum="9" parent="globals/Pm5FieldApp" pc="268439321" symbol="initialize"/>
+    </pcToLineNum>
+    <symbolTable>
+        <entry id="8388639" module="true" symbol="Graphics"/>
+        <entry field="true" id="53" symbol="&lt;globals/Pm5Delegate/&lt;&gt;_gen&gt;"/>
+        <entry field="true" id="31" symbol="&lt;globals/Pm5FieldView/&lt;&gt;_powerField&gt;"/>
+        <entry id="5" object="true" symbol="Pm5Delegate"/>
+        <entry field="true" id="23" symbol="&lt;globals/Pm5FieldView/&lt;&gt;_nPower&gt;"/>
+        <entry id="8388632" method="true" symbol="&lt;init&gt;"/>
+        <entry id="8389849" symbol="units"/>
+        <entry field="true" id="56" symbol="&lt;globals/Pm5Delegate/&lt;&gt;_service&gt;"/>
+        <entry id="49" method="true" symbol="onStrokePower"/>
+        <entry field="true" id="40" symbol="&lt;globals/Pm5FieldView/&lt;&gt;_sumLen&gt;"/>
+        <entry field="true" id="60" symbol="&lt;globals/Pm5Delegate/&lt;&gt;_view&gt;"/>
+        <entry id="47" method="true" symbol="onErgData"/>
+        <entry id="67" method="true" symbol="&lt;globals/Pm5Delegate/&lt;&gt;parseStrokePower&gt;"/>
+        <entry id="65" method="true" symbol="&lt;globals/Pm5Delegate/&lt;&gt;parseGeneral&gt;"/>
+        <entry field="true" id="30" symbol="&lt;globals/Pm5FieldView/&lt;&gt;_power&gt;"/>
+        <entry field="true" id="26" symbol="&lt;globals/Pm5FieldView/&lt;&gt;_pace&gt;"/>
+        <entry field="true" id="8388611" module="true" symbol="Toybox"/>
+        <entry field="true" id="39" symbol="&lt;globals/Pm5FieldView/&lt;&gt;_spm&gt;"/>
+        <entry field="true" id="59" symbol="&lt;globals/Pm5Delegate/&lt;&gt;_svc&gt;"/>
+        <entry field="true" id="44" symbol="&lt;globals/Pm5FieldView/&lt;&gt;_workField&gt;"/>
+        <entry field="true" id="43" symbol="&lt;globals/Pm5FieldView/&lt;&gt;_sumWork&gt;"/>
+        <entry id="8391256" method="true" symbol="onScanResults"/>
+        <entry field="true" id="33" symbol="&lt;globals/Pm5FieldView/&lt;&gt;_running&gt;"/>
+        <entry field="true" id="21" symbol="&lt;globals/Pm5FieldView/&lt;&gt;_lastRx&gt;"/>
+        <entry field="true" id="71" symbol="AppName"/>
+        <entry id="62" method="true" symbol="&lt;globals/Pm5Delegate/&lt;&gt;enableNext&gt;"/>
+        <entry id="8391262" method="true" symbol="onDescriptorWrite"/>
+        <entry field="true" id="55" symbol="&lt;globals/Pm5Delegate/&lt;&gt;_next&gt;"/>
+        <entry field="true" id="14" symbol="&lt;globals/Pm5FieldView/&lt;&gt;_dragFactorField&gt;"/>
+        <entry field="true" id="13" symbol="&lt;globals/Pm5FieldView/&lt;&gt;_dragFactor&gt;"/>
+        <entry id="4" module="true" symbol="globals/Rez/Strings"/>
+        <entry id="8388631" module="true" symbol="Activity"/>
+        <entry field="true" id="57" symbol="&lt;globals/Pm5Delegate/&lt;&gt;_stroke&gt;"/>
+        <entry id="8388648" module="true" symbol="WatchUi"/>
+        <entry field="true" id="32" symbol="&lt;globals/Pm5FieldView/&lt;&gt;_rateField&gt;"/>
+        <entry field="true" id="51" symbol="&lt;globals/Pm5Delegate/&lt;&gt;_add&gt;"/>
+        <entry id="2" module="true" symbol="globals/Rez"/>
+        <entry field="true" id="9" symbol="&lt;globals/Pm5FieldView/&lt;&gt;_count&gt;"/>
+        <entry id="8391340" symbol="descriptors"/>
+        <entry field="true" id="52" symbol="&lt;globals/Pm5Delegate/&lt;&gt;_chars&gt;"/>
+        <entry id="8389124" method="true" symbol="onUpdate"/>
+        <entry field="true" id="25" symbol="&lt;globals/Pm5FieldView/&lt;&gt;_nStrokes&gt;"/>
+        <entry id="8391263" method="true" symbol="onCharacteristicChanged"/>
+        <entry field="true" id="37" symbol="&lt;globals/Pm5FieldView/&lt;&gt;_sAvgWork&gt;"/>
+        <entry id="8388771" module="true" object="true" symbol="Drawables"/>
+        <entry field="true" id="18" symbol="&lt;globals/Pm5FieldView/&lt;&gt;_estimatedPowerField&gt;"/>
+        <entry id="8391258" method="true" symbol="onConnectedStateChanged"/>
+        <entry id="46" method="true" symbol="&lt;globals/Pm5FieldView/&lt;&gt;fresh&gt;"/>
+        <entry field="true" id="15" symbol="&lt;globals/Pm5FieldView/&lt;&gt;_driveLen&gt;"/>
+        <entry id="8389137" method="true" symbol="compute"/>
+        <entry field="true" id="42" symbol="&lt;globals/Pm5FieldView/&lt;&gt;_sumPower&gt;"/>
+        <entry field="true" id="29" symbol="&lt;globals/Pm5FieldView/&lt;&gt;_peakN&gt;"/>
+        <entry field="true" id="27" symbol="&lt;globals/Pm5FieldView/&lt;&gt;_paceField&gt;"/>
+        <entry field="true" id="50" symbol="&lt;globals/Pm5Delegate/&lt;&gt;_active&gt;"/>
+        <entry field="true" id="38" symbol="&lt;globals/Pm5FieldView/&lt;&gt;_sTotalStrokes&gt;"/>
+        <entry field="true" id="10" symbol="&lt;globals/Pm5FieldView/&lt;&gt;_countField&gt;"/>
+        <entry field="true" id="45" symbol="&lt;globals/Pm5FieldView/&lt;&gt;_workJ&gt;"/>
+        <entry id="3" module="true" symbol="globals/Rez/Drawables"/>
+        <entry field="true" id="24" symbol="&lt;globals/Pm5FieldView/&lt;&gt;_nStrokeSamples&gt;"/>
+        <entry field="true" id="34" symbol="&lt;globals/Pm5FieldView/&lt;&gt;_sAvgLen&gt;"/>
+        <entry id="8388644" module="true" symbol="System"/>
+        <entry id="8391257" method="true" symbol="onProfileRegister"/>
+        <entry id="8388769" module="true" object="true" symbol="Rez"/>
+        <entry field="true" id="22" symbol="&lt;globals/Pm5FieldView/&lt;&gt;_lastStrokeRx&gt;"/>
+        <entry id="8388640" module="true" symbol="Lang"/>
+        <entry field="true" id="70" symbol="LauncherIcon"/>
+        <entry id="8388610" symbol="statics"/>
+        <entry field="true" id="41" symbol="&lt;globals/Pm5FieldView/&lt;&gt;_sumPeak&gt;"/>
+        <entry field="true" id="17" symbol="&lt;globals/Pm5FieldView/&lt;&gt;_estimatedPower&gt;"/>
+        <entry field="true" id="16" symbol="&lt;globals/Pm5FieldView/&lt;&gt;_driveTime&gt;"/>
+        <entry field="true" id="28" symbol="&lt;globals/Pm5FieldView/&lt;&gt;_pageStartedAt&gt;"/>
+        <entry id="8389350" module="true" symbol="globals"/>
+        <entry id="8391334" symbol="uuid"/>
+        <entry id="8388770" module="true" object="true" symbol="Strings"/>
+        <entry field="true" id="54" symbol="&lt;globals/Pm5Delegate/&lt;&gt;_nameFilter&gt;"/>
+        <entry id="8391193" module="true" symbol="BluetoothLowEnergy"/>
+        <entry id="8388702" method="true" symbol="initialize"/>
+        <entry field="true" id="58" symbol="&lt;globals/Pm5Delegate/&lt;&gt;_strokeAdd&gt;"/>
+        <entry id="69" method="true" symbol="&lt;globals/Pm5Delegate/&lt;&gt;u24&gt;"/>
+        <entry id="8389780" module="true" symbol="FitContributor"/>
+        <entry id="7" object="true" symbol="Pm5FieldView"/>
+        <entry field="true" id="19" symbol="&lt;globals/Pm5FieldView/&lt;&gt;_lastCount&gt;"/>
+        <entry id="66" method="true" symbol="&lt;globals/Pm5Delegate/&lt;&gt;parseStroke&gt;"/>
+        <entry id="8389280" method="true" symbol="getInitialView"/>
+        <entry id="63" method="true" symbol="&lt;globals/Pm5Delegate/&lt;&gt;matches&gt;"/>
+        <entry id="8389847" symbol="mesgType"/>
+        <entry id="64" method="true" symbol="&lt;globals/Pm5Delegate/&lt;&gt;parseAdditional&gt;"/>
+        <entry id="8391341" symbol="characteristics"/>
+        <entry field="true" id="12" symbol="&lt;globals/Pm5FieldView/&lt;&gt;_distM&gt;"/>
+        <entry id="61" method="true" symbol="&lt;globals/Pm5Delegate/&lt;&gt;c2uuid&gt;"/>
+        <entry id="48" method="true" symbol="onStroke"/>
+        <entry field="true" id="36" symbol="&lt;globals/Pm5FieldView/&lt;&gt;_sAvgPower&gt;"/>
+        <entry field="true" id="8" symbol="&lt;globals/Pm5FieldView/&lt;&gt;_avgN&gt;"/>
+        <entry field="true" id="35" symbol="&lt;globals/Pm5FieldView/&lt;&gt;_sAvgPeak&gt;"/>
+        <entry field="true" id="11" symbol="&lt;globals/Pm5FieldView/&lt;&gt;_distField&gt;"/>
+        <entry id="68" method="true" symbol="&lt;globals/Pm5Delegate/&lt;&gt;u16&gt;"/>
+        <entry id="8391232" method="true" symbol="registerProfile"/>
+        <entry id="6" object="true" symbol="Pm5FieldApp"/>
+        <entry id="8388635" module="true" symbol="Application"/>
+        <entry field="true" id="20" symbol="&lt;globals/Pm5FieldView/&lt;&gt;_lastPowerRx&gt;"/>
+    </symbolTable>
+    <localVars>
+        <entry arg="true" endPc="268435657" name="spm" stackId="1" startPc="268435516"/>
+        <entry arg="true" endPc="268435657" name="pace" stackId="2" startPc="268435516"/>
+        <entry arg="true" endPc="268435657" name="distM" stackId="3" startPc="268435516"/>
+        <entry arg="true" endPc="268435657" name="dragFactor" stackId="4" startPc="268435516"/>
+        <entry endPc="268435589" name="speedMps" stackId="5" startPc="268435559"/>
+        <entry arg="true" endPc="268436139" name="info" stackId="1" startPc="268435658"/>
+        <entry endPc="268436138" name="running" stackId="2" startPc="268435661"/>
+        <entry arg="true" endPc="268436209" name="power" stackId="1" startPc="268436140"/>
+        <entry endPc="268436876" name="rec" stackId="1" startPc="268436213"/>
+        <entry endPc="268436876" name="ses" stackId="2" startPc="268436213"/>
+        <entry endPc="268436876" name="f" stackId="3" startPc="268436213"/>
+        <entry arg="true" endPc="268436896" name="stamp" stackId="1" startPc="268436878"/>
+        <entry arg="true" endPc="268436896" name="maxMs" stackId="2" startPc="268436878"/>
+        <entry arg="true" endPc="268437101" name="driveLen" stackId="1" startPc="268436897"/>
+        <entry arg="true" endPc="268437101" name="driveTime" stackId="2" startPc="268436897"/>
+        <entry arg="true" endPc="268437101" name="peakN" stackId="3" startPc="268436897"/>
+        <entry arg="true" endPc="268437101" name="avgN" stackId="4" startPc="268436897"/>
+        <entry arg="true" endPc="268437101" name="workJ" stackId="5" startPc="268436897"/>
+        <entry arg="true" endPc="268437101" name="count" stackId="6" startPc="268436897"/>
+        <entry endPc="268437079" name="addedStrokes" stackId="7" startPc="268436981"/>
+        <entry arg="true" endPc="268437915" name="dc" stackId="1" startPc="268437102"/>
+        <entry endPc="268437914" name="bg" stackId="2" startPc="268437105"/>
+        <entry endPc="268437914" name="fg" stackId="3" startPc="268437105"/>
+        <entry endPc="268437914" name="w" stackId="4" startPc="268437105"/>
+        <entry endPc="268437914" name="h" stackId="5" startPc="268437105"/>
+        <entry endPc="268437914" name="line1" stackId="6" startPc="268437105"/>
+        <entry endPc="268437914" name="line2" stackId="7" startPc="268437105"/>
+        <entry endPc="268437849" name="page" stackId="8" startPc="268437204"/>
+        <entry endPc="268437914" name="just" stackId="9" startPc="268437105"/>
+        <entry endPc="268438056" name="ch" stackId="1" startPc="268437919"/>
+        <entry endPc="268438056" name="cccd" stackId="2" startPc="268437919"/>
+        <entry arg="true" endPc="268438086" name="suffix" stackId="1" startPc="268438058"/>
+        <entry arg="true" endPc="268438114" name="uuid" stackId="1" startPc="268438087"/>
+        <entry arg="true" endPc="268438114" name="status" stackId="2" startPc="268438087"/>
+        <entry arg="true" endPc="268438261" name="value" stackId="1" startPc="268438115"/>
+        <entry endPc="268438260" name="driveLen" stackId="2" startPc="268438118"/>
+        <entry endPc="268438260" name="driveTime" stackId="3" startPc="268438118"/>
+        <entry endPc="268438260" name="peakN" stackId="4" startPc="268438118"/>
+        <entry endPc="268438260" name="avgN" stackId="5" startPc="268438118"/>
+        <entry endPc="268438260" name="workJ" stackId="6" startPc="268438118"/>
+        <entry endPc="268438260" name="count" stackId="7" startPc="268438118"/>
+        <entry arg="true" endPc="268438313" name="value" stackId="1" startPc="268438262"/>
+        <entry arg="true" endPc="268438333" name="v" stackId="1" startPc="268438314"/>
+        <entry arg="true" endPc="268438333" name="i" stackId="2" startPc="268438314"/>
+        <entry endPc="268438459" name="list" stackId="1" startPc="268438337"/>
+        <entry endPc="268438422" name="i" stackId="2" startPc="268438361"/>
+        <entry arg="true" endPc="268438577" name="scanResults" stackId="1" startPc="268438461"/>
+        <entry endPc="268438576" name="r" stackId="2" startPc="268438479"/>
+        <entry endPc="268438561" name="device" stackId="3" startPc="268438507"/>
+        <entry arg="true" endPc="268438714" name="ch" stackId="1" startPc="268438578"/>
+        <entry arg="true" endPc="268438714" name="value" stackId="2" startPc="268438578"/>
+        <entry endPc="268438713" name="id" stackId="3" startPc="268438581"/>
+        <entry arg="true" endPc="268438806" name="value" stackId="1" startPc="268438715"/>
+        <entry endPc="268438805" name="spm" stackId="2" startPc="268438718"/>
+        <entry endPc="268438805" name="pace" stackId="3" startPc="268438718"/>
+        <entry arg="true" endPc="268438816" name="descriptor" stackId="1" startPc="268438807"/>
+        <entry arg="true" endPc="268438816" name="status" stackId="2" startPc="268438807"/>
+        <entry arg="true" endPc="268438918" name="device" stackId="1" startPc="268438817"/>
+        <entry arg="true" endPc="268438918" name="state" stackId="2" startPc="268438817"/>
+        <entry arg="true" endPc="268438956" name="r" stackId="1" startPc="268438919"/>
+        <entry endPc="268438956" name="name" stackId="2" startPc="268438922"/>
+        <entry arg="true" endPc="268439041" name="value" stackId="1" startPc="268438957"/>
+        <entry endPc="268439040" name="dist" stackId="2" startPc="268438960"/>
+        <entry arg="true" endPc="268439073" name="v" stackId="1" startPc="268439042"/>
+        <entry arg="true" endPc="268439073" name="i" stackId="2" startPc="268439042"/>
+        <entry arg="true" endPc="268439240" name="view" stackId="1" startPc="268439074"/>
+        <entry endPc="268439318" name="view" stackId="1" startPc="268439244"/>
+        <entry endPc="268439318" name="ble" stackId="2" startPc="268439244"/>
+    </localVars>
+    <deviceInfo deviceVersion="3d0fb192a2cf01699aefd0f384af3f527e5885bd" partNumber="006-B4257-00"/>
+    <annotations>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="LauncherIcon"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="AppName"/>
+    </annotations>
+    <dataEntryOffsetMappings>
+        <dataEntry label="globals" offset="49" parentId="" symbolId="globals" type="module"/>
+        <dataEntry label="globals/Pm5FieldView" offset="116" parentId="globals" symbolId="Pm5FieldView" type="class"/>
+        <dataEntry label="globals/Pm5Delegate" offset="556" parentId="globals" symbolId="Pm5Delegate" type="class"/>
+        <dataEntry label="globals/Rez" offset="834" parentId="globals" symbolId="Rez" type="module"/>
+        <dataEntry label="globals/Pm5FieldApp" offset="878" parentId="globals" symbolId="Pm5FieldApp" type="class"/>
+        <dataEntry label="globals/Rez/Drawables" offset="931" parentId="Rez" symbolId="Drawables" type="module"/>
+        <dataEntry label="globals/Rez/Strings" offset="966" parentId="Rez" symbolId="Strings" type="module"/>
+    </dataEntryOffsetMappings>
+    <functions>
+        <functionEntry accessMode="public" endPc="268435471" name="&lt;init&gt;" parent="Pm5FieldView" startPc="268435460">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435483" name="&lt;init&gt;" parent="Pm5Delegate" startPc="268435472">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435503" name="&lt;init&gt;" parent="Rez" startPc="268435484">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435515" name="&lt;init&gt;" parent="Pm5FieldApp" startPc="268435504">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435657" name="onErgData" parent="Pm5FieldView" startPc="268435516">
+            <param id="spm"/>
+            <param id="pace"/>
+            <param id="distM"/>
+            <param id="dragFactor"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436139" name="compute" parent="Pm5FieldView" startPc="268435658">
+            <param id="info"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436209" name="onStrokePower" parent="Pm5FieldView" startPc="268436140">
+            <param id="power"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436877" name="initialize" parent="Pm5FieldView" startPc="268436210">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268436896" name="&lt;globals/Pm5FieldView/&lt;&gt;fresh&gt;" parent="Pm5FieldView" startPc="268436878">
+            <param id="stamp"/>
+            <param id="maxMs"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437101" name="onStroke" parent="Pm5FieldView" startPc="268436897">
+            <param id="driveLen"/>
+            <param id="driveTime"/>
+            <param id="peakN"/>
+            <param id="avgN"/>
+            <param id="workJ"/>
+            <param id="count"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437915" name="onUpdate" parent="Pm5FieldView" startPc="268437102">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268438057" name="&lt;globals/Pm5Delegate/&lt;&gt;enableNext&gt;" parent="Pm5Delegate" startPc="268437916">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268438086" name="&lt;globals/Pm5Delegate/&lt;&gt;c2uuid&gt;" parent="Pm5Delegate" startPc="268438058">
+            <param id="suffix"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438114" name="onProfileRegister" parent="Pm5Delegate" startPc="268438087">
+            <param id="uuid"/>
+            <param id="status"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268438261" name="&lt;globals/Pm5Delegate/&lt;&gt;parseStroke&gt;" parent="Pm5Delegate" startPc="268438115">
+            <param id="value"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268438313" name="&lt;globals/Pm5Delegate/&lt;&gt;parseStrokePower&gt;" parent="Pm5Delegate" startPc="268438262">
+            <param id="value"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268438333" name="&lt;globals/Pm5Delegate/&lt;&gt;u16&gt;" parent="Pm5Delegate" startPc="268438314">
+            <param id="v"/>
+            <param id="i"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438460" name="registerProfile" parent="Pm5Delegate" startPc="268438334">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438577" name="onScanResults" parent="Pm5Delegate" startPc="268438461">
+            <param id="scanResults"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438714" name="onCharacteristicChanged" parent="Pm5Delegate" startPc="268438578">
+            <param id="ch"/>
+            <param id="value"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268438806" name="&lt;globals/Pm5Delegate/&lt;&gt;parseAdditional&gt;" parent="Pm5Delegate" startPc="268438715">
+            <param id="value"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438816" name="onDescriptorWrite" parent="Pm5Delegate" startPc="268438807">
+            <param id="descriptor"/>
+            <param id="status"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438918" name="onConnectedStateChanged" parent="Pm5Delegate" startPc="268438817">
+            <param id="device"/>
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268438956" name="&lt;globals/Pm5Delegate/&lt;&gt;matches&gt;" parent="Pm5Delegate" startPc="268438919">
+            <param id="r"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268439041" name="&lt;globals/Pm5Delegate/&lt;&gt;parseGeneral&gt;" parent="Pm5Delegate" startPc="268438957">
+            <param id="value"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268439073" name="&lt;globals/Pm5Delegate/&lt;&gt;u24&gt;" parent="Pm5Delegate" startPc="268439042">
+            <param id="v"/>
+            <param id="i"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439240" name="initialize" parent="Pm5Delegate" startPc="268439074">
+            <param id="view"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Drawables">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Strings">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439318" name="getInitialView" parent="Pm5FieldApp" startPc="268439241">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439333" name="initialize" parent="Pm5FieldApp" startPc="268439319">
+            <documentation/>
+        </functionEntry>
+    </functions>
+</debugInfo>

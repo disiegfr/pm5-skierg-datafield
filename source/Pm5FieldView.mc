@@ -12,14 +12,10 @@ class Pm5FieldView extends WatchUi.DataField {
     private var _paceField;
     private var _distField;
     private var _dragFactorField;
-    private var _lenField;
-    private var _timeField;
-    private var _peakField;
-    private var _avgForceField;
     private var _workField;
+    private var _countField;
     private var _powerField;
     private var _estimatedPowerField;
-    private var _countField;
 
     // Session-level developer fields (per-stroke averages)
     private var _sAvgPeak;
@@ -67,19 +63,16 @@ class Pm5FieldView extends WatchUi.DataField {
         var ses = FitContributor.MESG_TYPE_SESSION;
         var f = FitContributor.DATA_TYPE_FLOAT;
 
+        // Record developer data is limited to 32 bytes per message.
         _rateField = createField("ski_stroke_rate", 0, f, {:mesgType => rec, :units => "spm"});
         _paceField = createField("ski_pace", 1, f, {:mesgType => rec, :units => "s/500m"});
         _distField = createField("ski_distance", 2, f, {:mesgType => rec, :units => "m"});
         _dragFactorField = createField("ski_drag_factor", 16, f, {:mesgType => rec, :units => "factor"});
-        _lenField = createField("ski_drive_length", 3, f, {:mesgType => rec, :units => "m"});
-        _timeField = createField("ski_drive_time", 4, f, {:mesgType => rec, :units => "s"});
-        _peakField = createField("ski_peak_force", 5, f, {:mesgType => rec, :units => "N"});
-        _avgForceField = createField("ski_avg_force", 6, f, {:mesgType => rec, :units => "N"});
         _workField = createField("ski_work_per_stroke", 7, f, {:mesgType => rec, :units => "J"});
-        _powerField = createField("ski_stroke_power", 8, f, {:mesgType => rec, :units => "W"});
-        _estimatedPowerField = createField("ski_estimated_power", 14, f, {:mesgType => rec, :units => "W"});
         _countField = createField("ski_stroke_count", 9, FitContributor.DATA_TYPE_UINT32,
             {:mesgType => rec, :units => "strokes"});
+        _powerField = createField("ski_stroke_power", 8, f, {:mesgType => rec, :units => "W"});
+        _estimatedPowerField = createField("ski_estimated_power", 14, f, {:mesgType => rec, :units => "W"});
 
         _sAvgPeak = createField("ski_avg_peak_force", 10, f, {:mesgType => ses, :units => "N"});
         _sAvgWork = createField("ski_avg_work_per_stroke", 11, f, {:mesgType => ses, :units => "J"});
@@ -173,13 +166,7 @@ class Pm5FieldView extends WatchUi.DataField {
             _dragFactorField.setData(_dragFactor);
         }
 
-        // Stroke values: one packet per stroke, so the latest stroke is written
-        // into every record until the next one arrives (up to 5 s of silence).
         if (fresh(_lastStrokeRx, 5000)) {
-            _lenField.setData(_driveLen);
-            _timeField.setData(_driveTime);
-            _peakField.setData(_peakN);
-            _avgForceField.setData(_avgN);
             _workField.setData(_workJ);
             _countField.setData(_count);
         }

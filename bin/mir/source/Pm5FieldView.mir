@@ -1,0 +1,1623 @@
+[ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Activity,1,14,22]; ]
+import Toybox.Activity;
+[ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 2; @symbol_importdef<0> = [Toybox,2,7,13]; @symbol_importdef<1> = [FitContributor,2,14,28]; ]
+import Toybox.FitContributor;
+[ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 3; @symbol_importdef<0> = [Toybox,3,7,13]; @symbol_importdef<1> = [Graphics,3,14,22]; ]
+import Toybox.Graphics;
+[ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 4; @symbol_importdef<0> = [Toybox,4,7,13]; @symbol_importdef<1> = [Lang,4,14,18]; ]
+import Toybox.Lang;
+[ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 5; @symbol_importdef<0> = [Toybox,5,7,13]; @symbol_importdef<1> = [System,5,14,20]; ]
+import Toybox.System;
+[ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 6; @symbol_importdef<0> = [Toybox,6,7,13]; @symbol_importdef<1> = [WatchUi,6,14,21]; ]
+import Toybox.WatchUi;
+[ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 8; @symbol_classdef = [Pm5FieldView,8,6,18]; @symbol_extends<0> = [WatchUi,8,27,34]; @symbol_extends<1> = [DataField,8,35,44]; ]
+class Pm5FieldView extends WatchUi.DataField {
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 8; ]
+    <init> {
+    }
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 8; ]
+    static
+    <init> {
+    }
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 11; @position = 16; @symbol_vardef = [_rateField,11,16,26]; ]
+    private
+    var _rateField;
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 12; @position = 16; @symbol_vardef = [_paceField,12,16,26]; ]
+    private
+    var _paceField;
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 13; @position = 16; @symbol_vardef = [_distField,13,16,26]; ]
+    private
+    var _distField;
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 14; @position = 16; @symbol_vardef = [_dragFactorField,14,16,32]; ]
+    private
+    var _dragFactorField;
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 15; @position = 16; @symbol_vardef = [_workField,15,16,26]; ]
+    private
+    var _workField;
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 16; @position = 16; @symbol_vardef = [_countField,16,16,27]; ]
+    private
+    var _countField;
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 17; @position = 16; @symbol_vardef = [_powerField,17,16,27]; ]
+    private
+    var _powerField;
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 18; @position = 16; @symbol_vardef = [_estimatedPowerField,18,16,36]; ]
+    private
+    var _estimatedPowerField;
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 21; @position = 16; @symbol_vardef = [_sAvgPeak,21,16,25]; ]
+    private
+    var _sAvgPeak;
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 22; @position = 16; @symbol_vardef = [_sAvgWork,22,16,25]; ]
+    private
+    var _sAvgWork;
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 23; @position = 16; @symbol_vardef = [_sAvgLen,23,16,24]; ]
+    private
+    var _sAvgLen;
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 24; @position = 16; @symbol_vardef = [_sAvgPower,24,16,26]; ]
+    private
+    var _sAvgPower;
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 25; @position = 16; @symbol_vardef = [_sTotalStrokes,25,16,30]; ]
+    private
+    var _sTotalStrokes;
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 28; @position = 16; @symbol_vardef = [_spm,28,16,20]; ]
+    private
+    var _spm = 0.0f;
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 29; @position = 16; @symbol_vardef = [_pace,29,16,21]; ]
+    private
+    var _pace = 0.0f;
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 30; @position = 16; @symbol_vardef = [_estimatedPower,30,16,31]; ]
+    private
+    var _estimatedPower = 0.0f;
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 31; @position = 16; @symbol_vardef = [_distM,31,16,22]; ]
+    private
+    var _distM = 0.0f;
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 32; @position = 16; @symbol_vardef = [_dragFactor,32,16,27]; ]
+    private
+    var _dragFactor = 0.0f;
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 33; @position = 16; @symbol_vardef = [_lastRx,33,16,23]; ]
+    private
+    var _lastRx = 0;
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 36; @position = 16; @symbol_vardef = [_driveLen,36,16,25]; ]
+    private
+    var _driveLen = 0.0f;
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 37; @position = 16; @symbol_vardef = [_driveTime,37,16,26]; ]
+    private
+    var _driveTime = 0.0f;
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 38; @position = 16; @symbol_vardef = [_peakN,38,16,22]; ]
+    private
+    var _peakN = 0.0f;
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 39; @position = 16; @symbol_vardef = [_avgN,39,16,21]; ]
+    private
+    var _avgN = 0.0f;
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 40; @position = 16; @symbol_vardef = [_workJ,40,16,22]; ]
+    private
+    var _workJ = 0.0f;
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 41; @position = 16; @symbol_vardef = [_count,41,16,22]; ]
+    private
+    var _count = 0;
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 42; @position = 16; @symbol_vardef = [_lastStrokeRx,42,16,29]; ]
+    private
+    var _lastStrokeRx = 0;
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 43; @position = 16; @symbol_vardef = [_power,43,16,22]; ]
+    private
+    var _power = 0.0f;
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 44; @position = 16; @symbol_vardef = [_lastPowerRx,44,16,28]; ]
+    private
+    var _lastPowerRx = 0;
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 45; @position = 16; @symbol_vardef = [_pageStartedAt,45,16,30]; ]
+    private
+    var _pageStartedAt = 0;
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 48; @position = 16; @symbol_vardef = [_running,48,16,24]; ]
+    private
+    var _running = false;
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 49; @position = 16; @symbol_vardef = [_lastCount,49,16,26]; ]
+    private
+    var _lastCount = -1;
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 50; @position = 16; @symbol_vardef = [_nStrokes,50,16,25]; ]
+    private
+    var _nStrokes = 0;
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 51; @position = 16; @symbol_vardef = [_nStrokeSamples,51,16,31]; ]
+    private
+    var _nStrokeSamples = 0;
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 52; @position = 16; @symbol_vardef = [_sumPeak,52,16,24]; ]
+    private
+    var _sumPeak = 0.0f;
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 53; @position = 16; @symbol_vardef = [_sumWork,53,16,24]; ]
+    private
+    var _sumWork = 0.0f;
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 54; @position = 16; @symbol_vardef = [_sumLen,54,16,23]; ]
+    private
+    var _sumLen = 0.0f;
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 55; @position = 16; @symbol_vardef = [_nPower,55,16,23]; ]
+    private
+    var _nPower = 0;
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 56; @position = 16; @symbol_vardef = [_sumPower,56,16,25]; ]
+    private
+    var _sumPower = 0.0f;
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 58; @symbol_functiondef = [initialize,58,13,23]; ]
+    function initialize() as Void {
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_58_26_83_4_start:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 59 8 ]
+        symbol [ DataField %tmp.2 59 8 17 ];
+        %tmp.2 = getv ? :DataField;
+        symbol [ initialize %tmp.3 59 18 28 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 60 8 ]
+        symbol [ System %tmp.4 60 25 31 ];
+        %tmp.4 = getm $.Toybox.System;
+        symbol [ getTimer %tmp.5 60 32 40 ];
+        %tmp.5 = getv function %tmp.4 :getTimer;
+        %tmp.6 = invoke %tmp.4 %tmp.5();
+        symbol [ _pageStartedAt ? 60 8 22 ];
+        putv self :_pageStartedAt %tmp.6;
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 62 8 ]
+        [ "_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_58_26_83_4_start" "_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_58_26_83_4_stop" ]
+        %rec.1 = local;
+        symbol [ rec %rec.1 62 12 15 ];
+        symbol [ FitContributor %tmp.7 62 18 32 ];
+        %tmp.7 = getm $.Toybox.FitContributor;
+        symbol [ MESG_TYPE_RECORD %tmp.8 62 33 49 ];
+        %tmp.8 = getv %tmp.7 :MESG_TYPE_RECORD;
+        lputv %rec.1 %tmp.8;
+        symbol [ rec %rec.1 62 12 15 ];
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 63 8 ]
+        [ "_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_58_26_83_4_start" "_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_58_26_83_4_stop" ]
+        %ses.2 = local;
+        symbol [ ses %ses.2 63 12 15 ];
+        symbol [ FitContributor %tmp.9 63 18 32 ];
+        %tmp.9 = getm $.Toybox.FitContributor;
+        symbol [ MESG_TYPE_SESSION %tmp.10 63 33 50 ];
+        %tmp.10 = getv %tmp.9 :MESG_TYPE_SESSION;
+        lputv %ses.2 %tmp.10;
+        symbol [ ses %ses.2 63 12 15 ];
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 64 8 ]
+        [ "_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_58_26_83_4_start" "_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_58_26_83_4_stop" ]
+        %f.3 = local;
+        symbol [ f %f.3 64 12 13 ];
+        symbol [ FitContributor %tmp.11 64 16 30 ];
+        %tmp.11 = getm $.Toybox.FitContributor;
+        symbol [ DATA_TYPE_FLOAT %tmp.12 64 31 46 ];
+        %tmp.12 = getv %tmp.11 :DATA_TYPE_FLOAT;
+        lputv %f.3 %tmp.12;
+        symbol [ f %f.3 64 12 13 ];
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 67 8 ]
+        %tmp.13 = self;
+        symbol [ createField %tmp.14 67 21 32 ];
+        %tmp.14 = getv function %tmp.13 :createField;
+        %tmp.15 = "ski_stroke_rate";
+        %tmp.16 = 0;
+        %tmp.17 = lgetv %f.3;
+        symbol [ f %tmp.17 67 55 56 ];
+        %tmp.18 = newd 2;
+        %tmp.20 = const :mesgType;
+        symbol [ mesgType %tmp.20 67 60 68 const ];
+        %tmp.21 = lgetv %rec.1;
+        symbol [ rec %tmp.21 67 72 75 ];
+        %tmp.22 = dup %tmp.18;
+        %tmp.23 = aputv %tmp.22 %tmp.20 %tmp.21;
+        %tmp.25 = const :units;
+        symbol [ units %tmp.25 67 78 83 const ];
+        %tmp.26 = "spm";
+        %tmp.27 = dup %tmp.23;
+        %tmp.28 = aputv %tmp.27 %tmp.25 %tmp.26;
+        %tmp.29 = invoke %tmp.13 %tmp.14(%tmp.15, %tmp.16, %tmp.17, %tmp.28);
+        symbol [ _rateField ? 67 8 18 ];
+        putv self :_rateField %tmp.29;
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 68 8 ]
+        %tmp.30 = self;
+        symbol [ createField %tmp.31 68 21 32 ];
+        %tmp.31 = getv function %tmp.30 :createField;
+        %tmp.32 = "ski_pace";
+        %tmp.33 = 1;
+        %tmp.34 = lgetv %f.3;
+        symbol [ f %tmp.34 68 48 49 ];
+        %tmp.35 = newd 2;
+        %tmp.37 = const :mesgType;
+        symbol [ mesgType %tmp.37 68 53 61 const ];
+        %tmp.38 = lgetv %rec.1;
+        symbol [ rec %tmp.38 68 65 68 ];
+        %tmp.39 = dup %tmp.35;
+        %tmp.40 = aputv %tmp.39 %tmp.37 %tmp.38;
+        %tmp.42 = const :units;
+        symbol [ units %tmp.42 68 71 76 const ];
+        %tmp.43 = "s/500m";
+        %tmp.44 = dup %tmp.40;
+        %tmp.45 = aputv %tmp.44 %tmp.42 %tmp.43;
+        %tmp.46 = invoke %tmp.30 %tmp.31(%tmp.32, %tmp.33, %tmp.34, %tmp.45);
+        symbol [ _paceField ? 68 8 18 ];
+        putv self :_paceField %tmp.46;
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 69 8 ]
+        %tmp.47 = self;
+        symbol [ createField %tmp.48 69 21 32 ];
+        %tmp.48 = getv function %tmp.47 :createField;
+        %tmp.49 = "ski_distance";
+        %tmp.50 = 2;
+        %tmp.51 = lgetv %f.3;
+        symbol [ f %tmp.51 69 52 53 ];
+        %tmp.52 = newd 2;
+        %tmp.54 = const :mesgType;
+        symbol [ mesgType %tmp.54 69 57 65 const ];
+        %tmp.55 = lgetv %rec.1;
+        symbol [ rec %tmp.55 69 69 72 ];
+        %tmp.56 = dup %tmp.52;
+        %tmp.57 = aputv %tmp.56 %tmp.54 %tmp.55;
+        %tmp.59 = const :units;
+        symbol [ units %tmp.59 69 75 80 const ];
+        %tmp.60 = "m";
+        %tmp.61 = dup %tmp.57;
+        %tmp.62 = aputv %tmp.61 %tmp.59 %tmp.60;
+        %tmp.63 = invoke %tmp.47 %tmp.48(%tmp.49, %tmp.50, %tmp.51, %tmp.62);
+        symbol [ _distField ? 69 8 18 ];
+        putv self :_distField %tmp.63;
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 70 8 ]
+        %tmp.64 = self;
+        symbol [ createField %tmp.65 70 27 38 ];
+        %tmp.65 = getv function %tmp.64 :createField;
+        %tmp.66 = "ski_drag_factor";
+        %tmp.67 = 16;
+        %tmp.68 = lgetv %f.3;
+        symbol [ f %tmp.68 70 62 63 ];
+        %tmp.69 = newd 2;
+        %tmp.71 = const :mesgType;
+        symbol [ mesgType %tmp.71 70 67 75 const ];
+        %tmp.72 = lgetv %rec.1;
+        symbol [ rec %tmp.72 70 79 82 ];
+        %tmp.73 = dup %tmp.69;
+        %tmp.74 = aputv %tmp.73 %tmp.71 %tmp.72;
+        %tmp.76 = const :units;
+        symbol [ units %tmp.76 70 85 90 const ];
+        %tmp.77 = "factor";
+        %tmp.78 = dup %tmp.74;
+        %tmp.79 = aputv %tmp.78 %tmp.76 %tmp.77;
+        %tmp.80 = invoke %tmp.64 %tmp.65(%tmp.66, %tmp.67, %tmp.68, %tmp.79);
+        symbol [ _dragFactorField ? 70 8 24 ];
+        putv self :_dragFactorField %tmp.80;
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 71 8 ]
+        %tmp.81 = self;
+        symbol [ createField %tmp.82 71 21 32 ];
+        %tmp.82 = getv function %tmp.81 :createField;
+        %tmp.83 = "ski_work_per_stroke";
+        %tmp.84 = 7;
+        %tmp.85 = lgetv %f.3;
+        symbol [ f %tmp.85 71 59 60 ];
+        %tmp.86 = newd 2;
+        %tmp.88 = const :mesgType;
+        symbol [ mesgType %tmp.88 71 64 72 const ];
+        %tmp.89 = lgetv %rec.1;
+        symbol [ rec %tmp.89 71 76 79 ];
+        %tmp.90 = dup %tmp.86;
+        %tmp.91 = aputv %tmp.90 %tmp.88 %tmp.89;
+        %tmp.93 = const :units;
+        symbol [ units %tmp.93 71 82 87 const ];
+        %tmp.94 = "J";
+        %tmp.95 = dup %tmp.91;
+        %tmp.96 = aputv %tmp.95 %tmp.93 %tmp.94;
+        %tmp.97 = invoke %tmp.81 %tmp.82(%tmp.83, %tmp.84, %tmp.85, %tmp.96);
+        symbol [ _workField ? 71 8 18 ];
+        putv self :_workField %tmp.97;
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 72 8 ]
+        %tmp.98 = self;
+        symbol [ createField %tmp.99 72 22 33 ];
+        %tmp.99 = getv function %tmp.98 :createField;
+        %tmp.100 = "ski_stroke_count";
+        %tmp.101 = 9;
+        symbol [ FitContributor %tmp.102 72 57 71 ];
+        %tmp.102 = getm $.Toybox.FitContributor;
+        symbol [ DATA_TYPE_UINT32 %tmp.103 72 72 88 ];
+        %tmp.103 = getv %tmp.102 :DATA_TYPE_UINT32;
+        %tmp.104 = newd 2;
+        %tmp.106 = const :mesgType;
+        symbol [ mesgType %tmp.106 73 14 22 const ];
+        %tmp.107 = lgetv %rec.1;
+        symbol [ rec %tmp.107 73 26 29 ];
+        %tmp.108 = dup %tmp.104;
+        %tmp.109 = aputv %tmp.108 %tmp.106 %tmp.107;
+        %tmp.111 = const :units;
+        symbol [ units %tmp.111 73 32 37 const ];
+        %tmp.112 = "strokes";
+        %tmp.113 = dup %tmp.109;
+        %tmp.114 = aputv %tmp.113 %tmp.111 %tmp.112;
+        %tmp.115 = invoke %tmp.98 %tmp.99(%tmp.100, %tmp.101, %tmp.103, %tmp.114);
+        symbol [ _countField ? 72 8 19 ];
+        putv self :_countField %tmp.115;
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 74 8 ]
+        %tmp.116 = self;
+        symbol [ createField %tmp.117 74 22 33 ];
+        %tmp.117 = getv function %tmp.116 :createField;
+        %tmp.118 = "ski_stroke_power";
+        %tmp.119 = 8;
+        %tmp.120 = lgetv %f.3;
+        symbol [ f %tmp.120 74 57 58 ];
+        %tmp.121 = newd 2;
+        %tmp.123 = const :mesgType;
+        symbol [ mesgType %tmp.123 74 62 70 const ];
+        %tmp.124 = lgetv %rec.1;
+        symbol [ rec %tmp.124 74 74 77 ];
+        %tmp.125 = dup %tmp.121;
+        %tmp.126 = aputv %tmp.125 %tmp.123 %tmp.124;
+        %tmp.128 = const :units;
+        symbol [ units %tmp.128 74 80 85 const ];
+        %tmp.129 = "W";
+        %tmp.130 = dup %tmp.126;
+        %tmp.131 = aputv %tmp.130 %tmp.128 %tmp.129;
+        %tmp.132 = invoke %tmp.116 %tmp.117(%tmp.118, %tmp.119, %tmp.120, %tmp.131);
+        symbol [ _powerField ? 74 8 19 ];
+        putv self :_powerField %tmp.132;
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 75 8 ]
+        %tmp.133 = self;
+        symbol [ createField %tmp.134 75 31 42 ];
+        %tmp.134 = getv function %tmp.133 :createField;
+        %tmp.135 = "ski_estimated_power";
+        %tmp.136 = 14;
+        %tmp.137 = lgetv %f.3;
+        symbol [ f %tmp.137 75 70 71 ];
+        %tmp.138 = newd 2;
+        %tmp.140 = const :mesgType;
+        symbol [ mesgType %tmp.140 75 75 83 const ];
+        %tmp.141 = lgetv %rec.1;
+        symbol [ rec %tmp.141 75 87 90 ];
+        %tmp.142 = dup %tmp.138;
+        %tmp.143 = aputv %tmp.142 %tmp.140 %tmp.141;
+        %tmp.145 = const :units;
+        symbol [ units %tmp.145 75 93 98 const ];
+        %tmp.146 = "W";
+        %tmp.147 = dup %tmp.143;
+        %tmp.148 = aputv %tmp.147 %tmp.145 %tmp.146;
+        %tmp.149 = invoke %tmp.133 %tmp.134(%tmp.135, %tmp.136, %tmp.137, %tmp.148);
+        symbol [ _estimatedPowerField ? 75 8 28 ];
+        putv self :_estimatedPowerField %tmp.149;
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 77 8 ]
+        %tmp.150 = self;
+        symbol [ createField %tmp.151 77 20 31 ];
+        %tmp.151 = getv function %tmp.150 :createField;
+        %tmp.152 = "ski_avg_peak_force";
+        %tmp.153 = 10;
+        %tmp.154 = lgetv %f.3;
+        symbol [ f %tmp.154 77 58 59 ];
+        %tmp.155 = newd 2;
+        %tmp.157 = const :mesgType;
+        symbol [ mesgType %tmp.157 77 63 71 const ];
+        %tmp.158 = lgetv %ses.2;
+        symbol [ ses %tmp.158 77 75 78 ];
+        %tmp.159 = dup %tmp.155;
+        %tmp.160 = aputv %tmp.159 %tmp.157 %tmp.158;
+        %tmp.162 = const :units;
+        symbol [ units %tmp.162 77 81 86 const ];
+        %tmp.163 = "N";
+        %tmp.164 = dup %tmp.160;
+        %tmp.165 = aputv %tmp.164 %tmp.162 %tmp.163;
+        %tmp.166 = invoke %tmp.150 %tmp.151(%tmp.152, %tmp.153, %tmp.154, %tmp.165);
+        symbol [ _sAvgPeak ? 77 8 17 ];
+        putv self :_sAvgPeak %tmp.166;
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 78 8 ]
+        %tmp.167 = self;
+        symbol [ createField %tmp.168 78 20 31 ];
+        %tmp.168 = getv function %tmp.167 :createField;
+        %tmp.169 = "ski_avg_work_per_stroke";
+        %tmp.170 = 11;
+        %tmp.171 = lgetv %f.3;
+        symbol [ f %tmp.171 78 63 64 ];
+        %tmp.172 = newd 2;
+        %tmp.174 = const :mesgType;
+        symbol [ mesgType %tmp.174 78 68 76 const ];
+        %tmp.175 = lgetv %ses.2;
+        symbol [ ses %tmp.175 78 80 83 ];
+        %tmp.176 = dup %tmp.172;
+        %tmp.177 = aputv %tmp.176 %tmp.174 %tmp.175;
+        %tmp.179 = const :units;
+        symbol [ units %tmp.179 78 86 91 const ];
+        %tmp.180 = "J";
+        %tmp.181 = dup %tmp.177;
+        %tmp.182 = aputv %tmp.181 %tmp.179 %tmp.180;
+        %tmp.183 = invoke %tmp.167 %tmp.168(%tmp.169, %tmp.170, %tmp.171, %tmp.182);
+        symbol [ _sAvgWork ? 78 8 17 ];
+        putv self :_sAvgWork %tmp.183;
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 79 8 ]
+        %tmp.184 = self;
+        symbol [ createField %tmp.185 79 19 30 ];
+        %tmp.185 = getv function %tmp.184 :createField;
+        %tmp.186 = "ski_avg_drive_length";
+        %tmp.187 = 12;
+        %tmp.188 = lgetv %f.3;
+        symbol [ f %tmp.188 79 59 60 ];
+        %tmp.189 = newd 2;
+        %tmp.191 = const :mesgType;
+        symbol [ mesgType %tmp.191 79 64 72 const ];
+        %tmp.192 = lgetv %ses.2;
+        symbol [ ses %tmp.192 79 76 79 ];
+        %tmp.193 = dup %tmp.189;
+        %tmp.194 = aputv %tmp.193 %tmp.191 %tmp.192;
+        %tmp.196 = const :units;
+        symbol [ units %tmp.196 79 82 87 const ];
+        %tmp.197 = "m";
+        %tmp.198 = dup %tmp.194;
+        %tmp.199 = aputv %tmp.198 %tmp.196 %tmp.197;
+        %tmp.200 = invoke %tmp.184 %tmp.185(%tmp.186, %tmp.187, %tmp.188, %tmp.199);
+        symbol [ _sAvgLen ? 79 8 16 ];
+        putv self :_sAvgLen %tmp.200;
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 80 8 ]
+        %tmp.201 = self;
+        symbol [ createField %tmp.202 80 21 32 ];
+        %tmp.202 = getv function %tmp.201 :createField;
+        %tmp.203 = "ski_avg_stroke_power";
+        %tmp.204 = 13;
+        %tmp.205 = lgetv %f.3;
+        symbol [ f %tmp.205 80 61 62 ];
+        %tmp.206 = newd 2;
+        %tmp.208 = const :mesgType;
+        symbol [ mesgType %tmp.208 80 66 74 const ];
+        %tmp.209 = lgetv %ses.2;
+        symbol [ ses %tmp.209 80 78 81 ];
+        %tmp.210 = dup %tmp.206;
+        %tmp.211 = aputv %tmp.210 %tmp.208 %tmp.209;
+        %tmp.213 = const :units;
+        symbol [ units %tmp.213 80 84 89 const ];
+        %tmp.214 = "W";
+        %tmp.215 = dup %tmp.211;
+        %tmp.216 = aputv %tmp.215 %tmp.213 %tmp.214;
+        %tmp.217 = invoke %tmp.201 %tmp.202(%tmp.203, %tmp.204, %tmp.205, %tmp.216);
+        symbol [ _sAvgPower ? 80 8 18 ];
+        putv self :_sAvgPower %tmp.217;
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 81 8 ]
+        %tmp.218 = self;
+        symbol [ createField %tmp.219 81 25 36 ];
+        %tmp.219 = getv function %tmp.218 :createField;
+        %tmp.220 = "ski_total_strokes";
+        %tmp.221 = 15;
+        symbol [ FitContributor %tmp.222 81 62 76 ];
+        %tmp.222 = getm $.Toybox.FitContributor;
+        symbol [ DATA_TYPE_UINT32 %tmp.223 81 77 93 ];
+        %tmp.223 = getv %tmp.222 :DATA_TYPE_UINT32;
+        %tmp.224 = newd 2;
+        %tmp.226 = const :mesgType;
+        symbol [ mesgType %tmp.226 82 14 22 const ];
+        %tmp.227 = lgetv %ses.2;
+        symbol [ ses %tmp.227 82 26 29 ];
+        %tmp.228 = dup %tmp.224;
+        %tmp.229 = aputv %tmp.228 %tmp.226 %tmp.227;
+        %tmp.231 = const :units;
+        symbol [ units %tmp.231 82 32 37 const ];
+        %tmp.232 = "strokes";
+        %tmp.233 = dup %tmp.229;
+        %tmp.234 = aputv %tmp.233 %tmp.231 %tmp.232;
+        %tmp.235 = invoke %tmp.218 %tmp.219(%tmp.220, %tmp.221, %tmp.223, %tmp.234);
+        symbol [ _sTotalStrokes ? 81 8 22 ];
+        putv self :_sTotalStrokes %tmp.235;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_58_26_83_4_stop:
+    }
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 88; @symbol_functiondef = [onErgData,88,13,22]; @symbol_param<0> = [spm,88,23,26]; @symbol_param<1> = [pace,88,28,32]; @symbol_param<2> = [distM,88,34,39]; @symbol_param<3> = [dragFactor,88,41,51]; ]
+    function onErgData(spm, pace, distM, dragFactor) {
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_88_53_102_4_start:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 89 8 ]
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_89_8_89_44_if_stmt:
+        %tmp.1 = lgetv %spm;
+        symbol [ spm %tmp.1 89 12 15 ];
+        %tmp.2 = null;
+        %tmp.3 = ne %tmp.1 %tmp.2;
+        bf %tmp.3 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_89_8_89_44_if_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_89_8_89_44_if_true:
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_89_30_89_44_start:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 89 32 ]
+        %tmp.4 = lgetv %spm;
+        symbol [ spm %tmp.4 89 39 42 ];
+        %tmp.5 = as %tmp.4 { (!Null) };
+        symbol [ _spm ? 89 32 36 ];
+        putv self :_spm %tmp.5;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_89_30_89_44_stop:
+        goto @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_89_8_89_44_if_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_89_8_89_44_if_end:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 90 8 ]
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_90_8_98_8_if_stmt:
+        %tmp.6 = lgetv %pace;
+        symbol [ pace %tmp.6 90 12 16 ];
+        %tmp.7 = null;
+        %tmp.8 = ne %tmp.6 %tmp.7;
+        bf %tmp.8 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_90_8_98_8_if_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_90_8_98_8_if_true:
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_90_26_98_8_start:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 91 12 ]
+        %tmp.9 = lgetv %pace;
+        symbol [ pace %tmp.9 91 20 24 ];
+        %tmp.10 = as %tmp.9 { (!Null) };
+        symbol [ _pace ? 91 12 17 ];
+        putv self :_pace %tmp.10;
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 92 12 ]
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_92_12_97_12_if_stmt:
+        %tmp.11 = lgetv %pace;
+        symbol [ pace %tmp.11 92 16 20 ];
+        %tmp.12 = as %tmp.11 { (!Null) };
+        %tmp.13 = 0.0f;
+        %tmp.14 = gt %tmp.12 %tmp.13;
+        bf %tmp.14 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_92_12_97_12_if_else_false;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_92_12_97_12_if_true:
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_92_29_95_12_start:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 93 16 ]
+        [ "_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_92_29_95_12_start" "_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_92_29_95_12_stop" ]
+        %speedMps.1 = local;
+        symbol [ speedMps %speedMps.1 93 20 28 ];
+        %tmp.15 = 500.0f;
+        %tmp.16 = lgetv %pace;
+        symbol [ pace %tmp.16 93 40 44 ];
+        %tmp.17 = as %tmp.16 { (!Null) };
+        %tmp.18 = div %tmp.15 %tmp.17;
+        lputv %speedMps.1 %tmp.18;
+        symbol [ speedMps %speedMps.1 93 20 28 ];
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 94 16 ]
+        %tmp.19 = 2.8f;
+        %tmp.20 = lgetv %speedMps.1;
+        symbol [ speedMps %tmp.20 94 41 49 ];
+        %tmp.21 = mul %tmp.19 %tmp.20;
+        %tmp.22 = lgetv %speedMps.1;
+        symbol [ speedMps %tmp.22 94 52 60 ];
+        %tmp.23 = mul %tmp.21 %tmp.22;
+        %tmp.24 = lgetv %speedMps.1;
+        symbol [ speedMps %tmp.24 94 63 71 ];
+        %tmp.25 = mul %tmp.23 %tmp.24;
+        symbol [ _estimatedPower ? 94 16 31 ];
+        putv self :_estimatedPower %tmp.25;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_92_29_95_12_stop:
+        goto @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_92_12_97_12_if_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_92_12_97_12_if_else_false:
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_95_19_97_12_start:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 96 16 ]
+        %tmp.26 = 0.0f;
+        symbol [ _estimatedPower ? 96 16 31 ];
+        putv self :_estimatedPower %tmp.26;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_95_19_97_12_stop:
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_92_12_97_12_if_end:
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_90_26_98_8_stop:
+        goto @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_90_8_98_8_if_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_90_8_98_8_if_end:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 99 8 ]
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_99_8_99_48_if_stmt:
+        %tmp.27 = lgetv %distM;
+        symbol [ distM %tmp.27 99 12 17 ];
+        %tmp.28 = null;
+        %tmp.29 = ne %tmp.27 %tmp.28;
+        bf %tmp.29 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_99_8_99_48_if_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_99_8_99_48_if_true:
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_99_30_99_48_start:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 99 32 ]
+        %tmp.30 = lgetv %distM;
+        symbol [ distM %tmp.30 99 41 46 ];
+        %tmp.31 = as %tmp.30 { (!Null) };
+        symbol [ _distM ? 99 32 38 ];
+        putv self :_distM %tmp.31;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_99_30_99_48_stop:
+        goto @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_99_8_99_48_if_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_99_8_99_48_if_end:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 100 8 ]
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_100_8_100_60_if_stmt:
+        %tmp.32 = lgetv %dragFactor;
+        symbol [ dragFactor %tmp.32 100 12 22 ];
+        %tmp.33 = null;
+        %tmp.34 = ne %tmp.32 %tmp.33;
+        bf %tmp.34 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_100_8_100_60_if_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_100_8_100_60_if_true:
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_100_32_100_60_start:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 100 34 ]
+        %tmp.35 = lgetv %dragFactor;
+        symbol [ dragFactor %tmp.35 100 48 58 ];
+        %tmp.36 = as %tmp.35 { (!Null) };
+        symbol [ _dragFactor ? 100 34 45 ];
+        putv self :_dragFactor %tmp.36;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_100_32_100_60_stop:
+        goto @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_100_8_100_60_if_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_100_8_100_60_if_end:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 101 8 ]
+        symbol [ System %tmp.37 101 18 24 ];
+        %tmp.37 = getm $.Toybox.System;
+        symbol [ getTimer %tmp.38 101 25 33 ];
+        %tmp.38 = getv function %tmp.37 :getTimer;
+        %tmp.39 = invoke %tmp.37 %tmp.38();
+        symbol [ _lastRx ? 101 8 15 ];
+        putv self :_lastRx %tmp.39;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_88_53_102_4_stop:
+    }
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 105; @symbol_functiondef = [onStroke,105,13,21]; @symbol_param<0> = [driveLen,105,22,30]; @symbol_param<1> = [driveTime,105,32,41]; @symbol_param<2> = [peakN,105,43,48]; @symbol_param<3> = [avgN,105,50,54]; @symbol_param<4> = [workJ,105,56,61]; @symbol_param<5> = [count,105,63,68]; ]
+    function onStroke(driveLen, driveTime, peakN, avgN, workJ, count) {
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_105_70_127_4_start:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 106 8 ]
+        %tmp.1 = lgetv %driveLen;
+        symbol [ driveLen %tmp.1 106 20 28 ];
+        symbol [ _driveLen ? 106 8 17 ];
+        putv self :_driveLen %tmp.1;
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 107 8 ]
+        %tmp.2 = lgetv %driveTime;
+        symbol [ driveTime %tmp.2 107 21 30 ];
+        symbol [ _driveTime ? 107 8 18 ];
+        putv self :_driveTime %tmp.2;
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 108 8 ]
+        %tmp.3 = lgetv %peakN;
+        symbol [ peakN %tmp.3 108 17 22 ];
+        symbol [ _peakN ? 108 8 14 ];
+        putv self :_peakN %tmp.3;
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 109 8 ]
+        %tmp.4 = lgetv %avgN;
+        symbol [ avgN %tmp.4 109 16 20 ];
+        symbol [ _avgN ? 109 8 13 ];
+        putv self :_avgN %tmp.4;
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 110 8 ]
+        %tmp.5 = lgetv %workJ;
+        symbol [ workJ %tmp.5 110 17 22 ];
+        symbol [ _workJ ? 110 8 14 ];
+        putv self :_workJ %tmp.5;
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 111 8 ]
+        symbol [ System %tmp.6 111 24 30 ];
+        %tmp.6 = getm $.Toybox.System;
+        symbol [ getTimer %tmp.7 111 31 39 ];
+        %tmp.7 = getv function %tmp.6 :getTimer;
+        %tmp.8 = invoke %tmp.6 %tmp.7();
+        symbol [ _lastStrokeRx ? 111 8 21 ];
+        putv self :_lastStrokeRx %tmp.8;
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 114 8 ]
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_114_8_124_8_if_stmt:
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_114_12_114_33_begin:
+        symbol [ _running %tmp.10 114 12 20 ];
+        %tmp.10 = getv ? :_running;
+        bf %tmp.10 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_114_8_124_8_if_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_114_24_114_33_true:
+        %tmp.11 = lgetv %count;
+        symbol [ count %tmp.11 114 24 29 ];
+        symbol [ _lastCount %tmp.13 114 33 43 ];
+        %tmp.13 = getv ? :_lastCount;
+        %tmp.14 = ne %tmp.11 %tmp.13;
+        push %tmp.14;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_114_24_114_33_end:
+        %tmp.15 = phi [%tmp.10 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_114_12_114_33_begin] [%tmp.14 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_114_24_114_33_true] [%tmp.15 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_114_24_114_33_end];
+        bf %tmp.15 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_114_8_124_8_if_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_114_8_124_8_if_true:
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_114_45_124_8_start:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 115 12 ]
+        [ "_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_114_45_124_8_start" "_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_114_45_124_8_stop" ]
+        %addedStrokes.1 = local;
+        symbol [ addedStrokes %addedStrokes.1 115 16 28 ];
+        %tmp.16 = lgetv %count;
+        symbol [ count %tmp.16 115 31 36 ];
+        symbol [ _lastCount %tmp.18 115 39 49 ];
+        %tmp.18 = getv ? :_lastCount;
+        %tmp.19 = sub %tmp.16 %tmp.18;
+        lputv %addedStrokes.1 %tmp.19;
+        symbol [ addedStrokes %addedStrokes.1 115 16 28 ];
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 116 12 ]
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_116_12_118_12_if_stmt:
+        %tmp.20 = lgetv %addedStrokes.1;
+        symbol [ addedStrokes %tmp.20 116 16 28 ];
+        %tmp.21 = 0;
+        %tmp.22 = lt %tmp.20 %tmp.21;
+        bf %tmp.22 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_116_12_118_12_if_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_116_12_118_12_if_true:
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_116_34_118_12_start:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 117 16 ]
+        %tmp.23 = lgetv %count;
+        symbol [ count %tmp.23 117 31 36 ];
+        lputv %addedStrokes.1 %tmp.23;
+        symbol [ addedStrokes %addedStrokes.1 117 16 28 ];
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_116_34_118_12_stop:
+        goto @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_116_12_118_12_if_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_116_12_118_12_if_end:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 119 12 ]
+        symbol [ _nStrokes %tmp.24 119 12 21 ];
+        %tmp.24 = getv self :_nStrokes;
+        %tmp.25 = lgetv %addedStrokes.1;
+        symbol [ addedStrokes %tmp.25 119 25 37 ];
+        %tmp.26 = add %tmp.24 %tmp.25;
+        symbol [ _nStrokes ? 119 12 21 ];
+        putv self :_nStrokes dup %tmp.26;
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 120 12 ]
+        symbol [ _nStrokeSamples %tmp.27 120 12 27 ];
+        %tmp.27 = getv self :_nStrokeSamples;
+        %tmp.28 = 1;
+        %tmp.29 = add %tmp.27 %tmp.28;
+        symbol [ _nStrokeSamples ? 120 12 27 ];
+        putv self :_nStrokeSamples dup %tmp.29;
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 121 12 ]
+        symbol [ _sumPeak %tmp.30 121 12 20 ];
+        %tmp.30 = getv self :_sumPeak;
+        %tmp.31 = lgetv %peakN;
+        symbol [ peakN %tmp.31 121 24 29 ];
+        %tmp.32 = add %tmp.30 %tmp.31;
+        symbol [ _sumPeak ? 121 12 20 ];
+        putv self :_sumPeak dup %tmp.32;
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 122 12 ]
+        symbol [ _sumWork %tmp.33 122 12 20 ];
+        %tmp.33 = getv self :_sumWork;
+        %tmp.34 = lgetv %workJ;
+        symbol [ workJ %tmp.34 122 24 29 ];
+        %tmp.35 = add %tmp.33 %tmp.34;
+        symbol [ _sumWork ? 122 12 20 ];
+        putv self :_sumWork dup %tmp.35;
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 123 12 ]
+        symbol [ _sumLen %tmp.36 123 12 19 ];
+        %tmp.36 = getv self :_sumLen;
+        %tmp.37 = lgetv %driveLen;
+        symbol [ driveLen %tmp.37 123 23 31 ];
+        %tmp.38 = add %tmp.36 %tmp.37;
+        symbol [ _sumLen ? 123 12 19 ];
+        putv self :_sumLen dup %tmp.38;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_114_45_124_8_stop:
+        goto @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_114_8_124_8_if_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_114_8_124_8_if_end:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 125 8 ]
+        %tmp.39 = lgetv %count;
+        symbol [ count %tmp.39 125 21 26 ];
+        symbol [ _lastCount ? 125 8 18 ];
+        putv self :_lastCount %tmp.39;
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 126 8 ]
+        %tmp.40 = lgetv %count;
+        symbol [ count %tmp.40 126 17 22 ];
+        symbol [ _count ? 126 8 14 ];
+        putv self :_count %tmp.40;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_105_70_127_4_stop:
+    }
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 130; @symbol_functiondef = [onStrokePower,130,13,26]; @symbol_param<0> = [power,130,27,32]; ]
+    function onStrokePower(power) {
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_130_34_137_4_start:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 131 8 ]
+        %tmp.1 = lgetv %power;
+        symbol [ power %tmp.1 131 17 22 ];
+        symbol [ _power ? 131 8 14 ];
+        putv self :_power %tmp.1;
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 132 8 ]
+        symbol [ System %tmp.2 132 23 29 ];
+        %tmp.2 = getm $.Toybox.System;
+        symbol [ getTimer %tmp.3 132 30 38 ];
+        %tmp.3 = getv function %tmp.2 :getTimer;
+        %tmp.4 = invoke %tmp.2 %tmp.3();
+        symbol [ _lastPowerRx ? 132 8 20 ];
+        putv self :_lastPowerRx %tmp.4;
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 133 8 ]
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_133_8_136_8_if_stmt:
+        symbol [ _running %tmp.6 133 12 20 ];
+        %tmp.6 = getv ? :_running;
+        bf %tmp.6 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_133_8_136_8_if_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_133_8_136_8_if_true:
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_133_22_136_8_start:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 134 12 ]
+        symbol [ _nPower %tmp.7 134 12 19 ];
+        %tmp.7 = getv self :_nPower;
+        %tmp.8 = 1;
+        %tmp.9 = add %tmp.7 %tmp.8;
+        symbol [ _nPower ? 134 12 19 ];
+        putv self :_nPower dup %tmp.9;
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 135 12 ]
+        symbol [ _sumPower %tmp.10 135 12 21 ];
+        %tmp.10 = getv self :_sumPower;
+        %tmp.11 = lgetv %power;
+        symbol [ power %tmp.11 135 25 30 ];
+        %tmp.12 = add %tmp.10 %tmp.11;
+        symbol [ _sumPower ? 135 12 21 ];
+        putv self :_sumPower dup %tmp.12;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_133_22_136_8_stop:
+        goto @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_133_8_136_8_if_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_133_8_136_8_if_end:
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_130_34_137_4_stop:
+    }
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 141; @symbol_functiondef = [fresh,141,21,26]; @symbol_param<0> = [stamp,141,27,32]; @symbol_param<1> = [maxMs,141,34,39]; ]
+    private
+    function fresh(stamp, maxMs) {
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_141_41_143_4_start:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 142 8 ]
+        symbol [ System %tmp.1 142 16 22 ];
+        %tmp.1 = getm $.Toybox.System;
+        symbol [ getTimer %tmp.2 142 23 31 ];
+        %tmp.2 = getv function %tmp.1 :getTimer;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        %tmp.4 = lgetv %stamp;
+        symbol [ stamp %tmp.4 142 36 41 ];
+        %tmp.5 = sub %tmp.3 %tmp.4;
+        %tmp.6 = lgetv %maxMs;
+        symbol [ maxMs %tmp.6 142 45 50 ];
+        %tmp.7 = lt %tmp.5 %tmp.6;
+        ret %tmp.7;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_141_41_143_4_stop:
+    }
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 146; @symbol_functiondef = [compute,146,13,20]; @symbol_param<0> = [info,146,21,25]; ]
+    function compute(info) {
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_146_27_187_4_start:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 147 8 ]
+        [ "_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_146_27_187_4_start" "_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_146_27_187_4_stop" ]
+        %running.1 = local;
+        symbol [ running %running.1 147 12 19 ];
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_147_23_147_67_begin:
+        %tmp.1 = lgetv %info;
+        symbol [ info %tmp.1 147 23 27 ];
+        %tmp.2 = null;
+        %tmp.3 = ne %tmp.1 %tmp.2;
+        %tmp.4 = dup %tmp.3;
+        bf %tmp.4 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_147_39_147_67_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_147_39_147_67_true:
+        %tmp.5 = lgetv %info;
+        symbol [ info %tmp.5 147 39 43 ];
+        %tmp.6 = as %tmp.5 { (!Null) };
+        symbol [ timerState %tmp.7 147 44 54 ];
+        %tmp.7 = getv %tmp.6 :timerState;
+        symbol [ Activity %tmp.8 147 58 66 ];
+        %tmp.8 = getm $.Toybox.Activity;
+        symbol [ TIMER_STATE_ON %tmp.9 147 67 81 ];
+        %tmp.9 = getv %tmp.8 :TIMER_STATE_ON;
+        %tmp.10 = eq %tmp.7 %tmp.9;
+        %tmp.11 = and %tmp.3 %tmp.10;
+        push %tmp.11;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_147_39_147_67_end:
+        %tmp.12 = phi [%tmp.4 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_147_23_147_67_begin] [%tmp.11 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_147_39_147_67_true] [%tmp.12 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_147_39_147_67_end];
+        lputv %running.1 %tmp.12;
+        symbol [ running %running.1 147 12 19 ];
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 148 8 ]
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_148_8_157_8_if_stmt:
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_148_12_148_24_begin:
+        %tmp.13 = lgetv %running.1;
+        symbol [ running %tmp.13 148 12 19 ];
+        bf %tmp.13 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_148_8_157_8_if_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_148_23_148_24_true:
+        symbol [ _running %tmp.15 148 24 32 ];
+        %tmp.15 = getv ? :_running;
+        %tmp.16 = not %tmp.15;
+        push %tmp.16;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_148_23_148_24_end:
+        %tmp.17 = phi [%tmp.13 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_148_12_148_24_begin] [%tmp.16 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_148_23_148_24_true] [%tmp.17 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_148_23_148_24_end];
+        bf %tmp.17 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_148_8_157_8_if_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_148_8_157_8_if_true:
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_148_34_157_8_start:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 149 12 ]
+        %tmp.18 = 0;
+        symbol [ _nStrokes ? 149 12 21 ];
+        putv self :_nStrokes %tmp.18;
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 150 12 ]
+        %tmp.19 = 0;
+        symbol [ _nStrokeSamples ? 150 12 27 ];
+        putv self :_nStrokeSamples %tmp.19;
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 151 12 ]
+        symbol [ _count %tmp.21 151 25 31 ];
+        %tmp.21 = getv ? :_count;
+        symbol [ _lastCount ? 151 12 22 ];
+        putv self :_lastCount %tmp.21;
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 152 12 ]
+        %tmp.22 = 0.0f;
+        symbol [ _sumPeak ? 152 12 20 ];
+        putv self :_sumPeak %tmp.22;
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 153 12 ]
+        %tmp.23 = 0.0f;
+        symbol [ _sumWork ? 153 12 20 ];
+        putv self :_sumWork %tmp.23;
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 154 12 ]
+        %tmp.24 = 0.0f;
+        symbol [ _sumLen ? 154 12 19 ];
+        putv self :_sumLen %tmp.24;
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 155 12 ]
+        %tmp.25 = 0;
+        symbol [ _nPower ? 155 12 19 ];
+        putv self :_nPower %tmp.25;
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 156 12 ]
+        %tmp.26 = 0.0f;
+        symbol [ _sumPower ? 156 12 21 ];
+        putv self :_sumPower %tmp.26;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_148_34_157_8_stop:
+        goto @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_148_8_157_8_if_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_148_8_157_8_if_end:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 158 8 ]
+        %tmp.27 = lgetv %running.1;
+        symbol [ running %tmp.27 158 19 26 ];
+        symbol [ _running ? 158 8 16 ];
+        putv self :_running %tmp.27;
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 161 8 ]
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_161_8_167_8_if_stmt:
+        %tmp.28 = self;
+        symbol [ fresh %tmp.29 161 12 17 ];
+        %tmp.29 = getv function %tmp.28 :fresh;
+        symbol [ _lastRx %tmp.31 161 18 25 ];
+        %tmp.31 = getv ? :_lastRx;
+        %tmp.32 = 3000;
+        %tmp.33 = invoke %tmp.28 %tmp.29(%tmp.31, %tmp.32);
+        bf %tmp.33 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_161_8_167_8_if_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_161_8_167_8_if_true:
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_161_34_167_8_start:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 162 12 ]
+        symbol [ _rateField %tmp.35 162 12 22 ];
+        %tmp.35 = getv ? :_rateField;
+        symbol [ setData %tmp.36 162 23 30 ];
+        %tmp.36 = getv function %tmp.35 :setData;
+        symbol [ _spm %tmp.38 162 31 35 ];
+        %tmp.38 = getv ? :_spm;
+        invoke %tmp.35 %tmp.36(%tmp.38);
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 163 12 ]
+        symbol [ _paceField %tmp.40 163 12 22 ];
+        %tmp.40 = getv ? :_paceField;
+        symbol [ setData %tmp.41 163 23 30 ];
+        %tmp.41 = getv function %tmp.40 :setData;
+        symbol [ _pace %tmp.43 163 31 36 ];
+        %tmp.43 = getv ? :_pace;
+        invoke %tmp.40 %tmp.41(%tmp.43);
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 164 12 ]
+        symbol [ _distField %tmp.45 164 12 22 ];
+        %tmp.45 = getv ? :_distField;
+        symbol [ setData %tmp.46 164 23 30 ];
+        %tmp.46 = getv function %tmp.45 :setData;
+        symbol [ _distM %tmp.48 164 31 37 ];
+        %tmp.48 = getv ? :_distM;
+        invoke %tmp.45 %tmp.46(%tmp.48);
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 165 12 ]
+        symbol [ _estimatedPowerField %tmp.50 165 12 32 ];
+        %tmp.50 = getv ? :_estimatedPowerField;
+        symbol [ setData %tmp.51 165 33 40 ];
+        %tmp.51 = getv function %tmp.50 :setData;
+        symbol [ _estimatedPower %tmp.53 165 41 56 ];
+        %tmp.53 = getv ? :_estimatedPower;
+        invoke %tmp.50 %tmp.51(%tmp.53);
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 166 12 ]
+        symbol [ _dragFactorField %tmp.55 166 12 28 ];
+        %tmp.55 = getv ? :_dragFactorField;
+        symbol [ setData %tmp.56 166 29 36 ];
+        %tmp.56 = getv function %tmp.55 :setData;
+        symbol [ _dragFactor %tmp.58 166 37 48 ];
+        %tmp.58 = getv ? :_dragFactor;
+        invoke %tmp.55 %tmp.56(%tmp.58);
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_161_34_167_8_stop:
+        goto @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_161_8_167_8_if_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_161_8_167_8_if_end:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 169 8 ]
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_169_8_172_8_if_stmt:
+        %tmp.59 = self;
+        symbol [ fresh %tmp.60 169 12 17 ];
+        %tmp.60 = getv function %tmp.59 :fresh;
+        symbol [ _lastStrokeRx %tmp.62 169 18 31 ];
+        %tmp.62 = getv ? :_lastStrokeRx;
+        %tmp.63 = 5000;
+        %tmp.64 = invoke %tmp.59 %tmp.60(%tmp.62, %tmp.63);
+        bf %tmp.64 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_169_8_172_8_if_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_169_8_172_8_if_true:
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_169_40_172_8_start:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 170 12 ]
+        symbol [ _workField %tmp.66 170 12 22 ];
+        %tmp.66 = getv ? :_workField;
+        symbol [ setData %tmp.67 170 23 30 ];
+        %tmp.67 = getv function %tmp.66 :setData;
+        symbol [ _workJ %tmp.69 170 31 37 ];
+        %tmp.69 = getv ? :_workJ;
+        invoke %tmp.66 %tmp.67(%tmp.69);
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 171 12 ]
+        symbol [ _countField %tmp.71 171 12 23 ];
+        %tmp.71 = getv ? :_countField;
+        symbol [ setData %tmp.72 171 24 31 ];
+        %tmp.72 = getv function %tmp.71 :setData;
+        symbol [ _count %tmp.74 171 32 38 ];
+        %tmp.74 = getv ? :_count;
+        invoke %tmp.71 %tmp.72(%tmp.74);
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_169_40_172_8_stop:
+        goto @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_169_8_172_8_if_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_169_8_172_8_if_end:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 173 8 ]
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_173_8_175_8_if_stmt:
+        %tmp.75 = self;
+        symbol [ fresh %tmp.76 173 12 17 ];
+        %tmp.76 = getv function %tmp.75 :fresh;
+        symbol [ _lastPowerRx %tmp.78 173 18 30 ];
+        %tmp.78 = getv ? :_lastPowerRx;
+        %tmp.79 = 5000;
+        %tmp.80 = invoke %tmp.75 %tmp.76(%tmp.78, %tmp.79);
+        bf %tmp.80 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_173_8_175_8_if_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_173_8_175_8_if_true:
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_173_39_175_8_start:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 174 12 ]
+        symbol [ _powerField %tmp.82 174 12 23 ];
+        %tmp.82 = getv ? :_powerField;
+        symbol [ setData %tmp.83 174 24 31 ];
+        %tmp.83 = getv function %tmp.82 :setData;
+        symbol [ _power %tmp.85 174 32 38 ];
+        %tmp.85 = getv ? :_power;
+        invoke %tmp.82 %tmp.83(%tmp.85);
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_173_39_175_8_stop:
+        goto @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_173_8_175_8_if_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_173_8_175_8_if_end:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 178 8 ]
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_178_8_182_8_if_stmt:
+        symbol [ _nStrokeSamples %tmp.87 178 12 27 ];
+        %tmp.87 = getv ? :_nStrokeSamples;
+        %tmp.88 = 0;
+        %tmp.89 = gt %tmp.87 %tmp.88;
+        bf %tmp.89 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_178_8_182_8_if_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_178_8_182_8_if_true:
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_178_33_182_8_start:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 179 12 ]
+        symbol [ _sAvgPeak %tmp.91 179 12 21 ];
+        %tmp.91 = getv ? :_sAvgPeak;
+        symbol [ setData %tmp.92 179 22 29 ];
+        %tmp.92 = getv function %tmp.91 :setData;
+        symbol [ _sumPeak %tmp.94 179 30 38 ];
+        %tmp.94 = getv ? :_sumPeak;
+        symbol [ _nStrokeSamples %tmp.96 179 41 56 ];
+        %tmp.96 = getv ? :_nStrokeSamples;
+        %tmp.97 = div %tmp.94 %tmp.96;
+        invoke %tmp.91 %tmp.92(%tmp.97);
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 180 12 ]
+        symbol [ _sAvgWork %tmp.99 180 12 21 ];
+        %tmp.99 = getv ? :_sAvgWork;
+        symbol [ setData %tmp.100 180 22 29 ];
+        %tmp.100 = getv function %tmp.99 :setData;
+        symbol [ _sumWork %tmp.102 180 30 38 ];
+        %tmp.102 = getv ? :_sumWork;
+        symbol [ _nStrokeSamples %tmp.104 180 41 56 ];
+        %tmp.104 = getv ? :_nStrokeSamples;
+        %tmp.105 = div %tmp.102 %tmp.104;
+        invoke %tmp.99 %tmp.100(%tmp.105);
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 181 12 ]
+        symbol [ _sAvgLen %tmp.107 181 12 20 ];
+        %tmp.107 = getv ? :_sAvgLen;
+        symbol [ setData %tmp.108 181 21 28 ];
+        %tmp.108 = getv function %tmp.107 :setData;
+        symbol [ _sumLen %tmp.110 181 29 36 ];
+        %tmp.110 = getv ? :_sumLen;
+        symbol [ _nStrokeSamples %tmp.112 181 39 54 ];
+        %tmp.112 = getv ? :_nStrokeSamples;
+        %tmp.113 = div %tmp.110 %tmp.112;
+        invoke %tmp.107 %tmp.108(%tmp.113);
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_178_33_182_8_stop:
+        goto @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_178_8_182_8_if_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_178_8_182_8_if_end:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 183 8 ]
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_183_8_185_8_if_stmt:
+        symbol [ _nPower %tmp.115 183 12 19 ];
+        %tmp.115 = getv ? :_nPower;
+        %tmp.116 = 0;
+        %tmp.117 = gt %tmp.115 %tmp.116;
+        bf %tmp.117 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_183_8_185_8_if_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_183_8_185_8_if_true:
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_183_25_185_8_start:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 184 12 ]
+        symbol [ _sAvgPower %tmp.119 184 12 22 ];
+        %tmp.119 = getv ? :_sAvgPower;
+        symbol [ setData %tmp.120 184 23 30 ];
+        %tmp.120 = getv function %tmp.119 :setData;
+        symbol [ _sumPower %tmp.122 184 31 40 ];
+        %tmp.122 = getv ? :_sumPower;
+        symbol [ _nPower %tmp.124 184 43 50 ];
+        %tmp.124 = getv ? :_nPower;
+        %tmp.125 = div %tmp.122 %tmp.124;
+        invoke %tmp.119 %tmp.120(%tmp.125);
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_183_25_185_8_stop:
+        goto @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_183_8_185_8_if_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_183_8_185_8_if_end:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 186 8 ]
+        symbol [ _sTotalStrokes %tmp.127 186 8 22 ];
+        %tmp.127 = getv ? :_sTotalStrokes;
+        symbol [ setData %tmp.128 186 23 30 ];
+        %tmp.128 = getv function %tmp.127 :setData;
+        symbol [ _nStrokes %tmp.130 186 31 40 ];
+        %tmp.130 = getv ? :_nStrokes;
+        invoke %tmp.127 %tmp.128(%tmp.130);
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_146_27_187_4_stop:
+    }
+    [ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 189; @symbol_functiondef = [onUpdate,189,13,21]; @symbol_param<0> = [dc,189,22,24]; ]
+    function onUpdate(dc) {
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_189_26_225_4_start:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 190 8 ]
+        [ "_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_189_26_225_4_start" "_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_189_26_225_4_stop" ]
+        %bg.1 = local;
+        symbol [ bg %bg.1 190 12 14 ];
+        %tmp.1 = self;
+        symbol [ getBackgroundColor %tmp.2 190 17 35 ];
+        %tmp.2 = getv function %tmp.1 :getBackgroundColor;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        lputv %bg.1 %tmp.3;
+        symbol [ bg %bg.1 190 12 14 ];
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 191 8 ]
+        [ "_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_189_26_225_4_start" "_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_189_26_225_4_stop" ]
+        %fg.2 = local;
+        symbol [ fg %fg.2 191 12 14 ];
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_191_17_191_80_begin:
+        %tmp.4 = lgetv %bg.1;
+        symbol [ bg %tmp.4 191 18 20 ];
+        symbol [ Graphics %tmp.5 191 24 32 ];
+        %tmp.5 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.6 191 33 44 ];
+        %tmp.6 = getv %tmp.5 :COLOR_BLACK;
+        %tmp.7 = eq %tmp.4 %tmp.6;
+        bf %tmp.7 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_191_17_191_80_else_false;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_191_17_191_80_true:
+        symbol [ Graphics %tmp.8 191 48 56 ];
+        %tmp.8 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.9 191 57 68 ];
+        %tmp.9 = getv %tmp.8 :COLOR_WHITE;
+        push %tmp.9;
+        goto @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_191_17_191_80_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_191_17_191_80_else_false:
+        symbol [ Graphics %tmp.10 191 71 79 ];
+        %tmp.10 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.11 191 80 91 ];
+        %tmp.11 = getv %tmp.10 :COLOR_BLACK;
+        push %tmp.11;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_191_17_191_80_end:
+        %tmp.12 = phi [%tmp.7 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_191_17_191_80_begin] [%tmp.9 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_191_17_191_80_true] [%tmp.11 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_191_17_191_80_else_false] [%tmp.12 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_191_17_191_80_end];
+        lputv %fg.2 %tmp.12;
+        symbol [ fg %fg.2 191 12 14 ];
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 192 8 ]
+        %tmp.13 = lgetv %dc;
+        symbol [ dc %tmp.13 192 8 10 ];
+        symbol [ setColor %tmp.14 192 11 19 ];
+        %tmp.14 = getv function %tmp.13 :setColor;
+        %tmp.15 = lgetv %fg.2;
+        symbol [ fg %tmp.15 192 20 22 ];
+        %tmp.16 = lgetv %bg.1;
+        symbol [ bg %tmp.16 192 24 26 ];
+        invoke %tmp.13 %tmp.14(%tmp.15, %tmp.16);
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 193 8 ]
+        %tmp.17 = lgetv %dc;
+        symbol [ dc %tmp.17 193 8 10 ];
+        symbol [ clear %tmp.18 193 11 16 ];
+        %tmp.18 = getv function %tmp.17 :clear;
+        invoke %tmp.17 %tmp.18();
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 195 8 ]
+        [ "_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_189_26_225_4_start" "_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_189_26_225_4_stop" ]
+        %w.3 = local;
+        symbol [ w %w.3 195 12 13 ];
+        %tmp.19 = lgetv %dc;
+        symbol [ dc %tmp.19 195 16 18 ];
+        symbol [ getWidth %tmp.20 195 19 27 ];
+        %tmp.20 = getv function %tmp.19 :getWidth;
+        %tmp.21 = invoke %tmp.19 %tmp.20();
+        lputv %w.3 %tmp.21;
+        symbol [ w %w.3 195 12 13 ];
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 196 8 ]
+        [ "_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_189_26_225_4_start" "_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_189_26_225_4_stop" ]
+        %h.4 = local;
+        symbol [ h %h.4 196 12 13 ];
+        %tmp.22 = lgetv %dc;
+        symbol [ dc %tmp.22 196 16 18 ];
+        symbol [ getHeight %tmp.23 196 19 28 ];
+        %tmp.23 = getv function %tmp.22 :getHeight;
+        %tmp.24 = invoke %tmp.22 %tmp.23();
+        lputv %h.4 %tmp.24;
+        symbol [ h %h.4 196 12 13 ];
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 197 8 ]
+        [ "_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_189_26_225_4_start" "_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_189_26_225_4_stop" ]
+        %line1.5 = local;
+        symbol [ line1 %line1.5 197 12 17 ];
+        %tmp.25 = "-- no erg --";
+        lputv %line1.5 %tmp.25;
+        symbol [ line1 %line1.5 197 12 17 ];
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 198 8 ]
+        [ "_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_189_26_225_4_start" "_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_189_26_225_4_stop" ]
+        %line2.6 = local;
+        symbol [ line2 %line2.6 198 12 17 ];
+        %tmp.26 = "";
+        lputv %line2.6 %tmp.26;
+        symbol [ line2 %line2.6 198 12 17 ];
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 199 8 ]
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_199_8_220_8_if_stmt:
+        %tmp.27 = self;
+        symbol [ fresh %tmp.28 199 12 17 ];
+        %tmp.28 = getv function %tmp.27 :fresh;
+        symbol [ _lastRx %tmp.30 199 18 25 ];
+        %tmp.30 = getv ? :_lastRx;
+        %tmp.31 = 3000;
+        %tmp.32 = invoke %tmp.27 %tmp.28(%tmp.30, %tmp.31);
+        bf %tmp.32 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_199_8_220_8_if_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_199_8_220_8_if_true:
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_199_34_220_8_start:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 200 12 ]
+        [ "_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_199_34_220_8_start" "_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_199_34_220_8_stop" ]
+        %page.7 = local;
+        symbol [ page %page.7 200 16 20 ];
+        symbol [ System %tmp.33 200 26 32 ];
+        %tmp.33 = getm $.Toybox.System;
+        symbol [ getTimer %tmp.34 200 33 41 ];
+        %tmp.34 = getv function %tmp.33 :getTimer;
+        %tmp.35 = invoke %tmp.33 %tmp.34();
+        symbol [ _pageStartedAt %tmp.37 200 46 60 ];
+        %tmp.37 = getv ? :_pageStartedAt;
+        %tmp.38 = sub %tmp.35 %tmp.37;
+        %tmp.39 = 5000;
+        %tmp.40 = div %tmp.38 %tmp.39;
+        symbol [ toNumber %tmp.41 200 70 78 ];
+        %tmp.41 = getv function %tmp.40 :toNumber;
+        %tmp.42 = invoke %tmp.40 %tmp.41();
+        %tmp.43 = 6;
+        %tmp.44 = mod %tmp.42 %tmp.43;
+        lputv %page.7 %tmp.44;
+        symbol [ page %page.7 200 16 20 ];
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 201 12 ]
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_201_12_219_12_if_stmt:
+        %tmp.45 = lgetv %page.7;
+        symbol [ page %tmp.45 201 16 20 ];
+        %tmp.46 = 0;
+        %tmp.47 = eq %tmp.45 %tmp.46;
+        bf %tmp.47 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_201_12_219_12_if_false;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_201_12_219_12_if_true:
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_201_27_204_12_start:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 202 16 ]
+        %tmp.48 = "RATE ";
+        symbol [ _spm %tmp.50 202 34 38 ];
+        %tmp.50 = getv ? :_spm;
+        symbol [ format %tmp.51 202 39 45 ];
+        %tmp.51 = getv function %tmp.50 :format;
+        %tmp.52 = "%.0f";
+        %tmp.53 = invoke %tmp.50 %tmp.51(%tmp.52);
+        %tmp.54 = add %tmp.48 %tmp.53;
+        %tmp.55 = " spm";
+        %tmp.56 = add %tmp.54 %tmp.55;
+        lputv %line1.5 %tmp.56;
+        symbol [ line1 %line1.5 202 16 21 ];
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 203 16 ]
+        %tmp.57 = "PACE ";
+        symbol [ _pace %tmp.59 203 34 39 ];
+        %tmp.59 = getv ? :_pace;
+        symbol [ format %tmp.60 203 40 46 ];
+        %tmp.60 = getv function %tmp.59 :format;
+        %tmp.61 = "%.1f";
+        %tmp.62 = invoke %tmp.59 %tmp.60(%tmp.61);
+        %tmp.63 = add %tmp.57 %tmp.62;
+        %tmp.64 = " s/500m";
+        %tmp.65 = add %tmp.63 %tmp.64;
+        lputv %line2.6 %tmp.65;
+        symbol [ line2 %line2.6 203 16 21 ];
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_201_27_204_12_stop:
+        goto @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_201_12_219_12_if_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_201_12_219_12_if_false:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 204 19 ]
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_204_19_219_12_if_stmt:
+        %tmp.66 = lgetv %page.7;
+        symbol [ page %tmp.66 204 23 27 ];
+        %tmp.67 = 1;
+        %tmp.68 = eq %tmp.66 %tmp.67;
+        bf %tmp.68 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_204_19_219_12_if_false;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_204_19_219_12_if_true:
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_204_34_207_12_start:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 205 16 ]
+        %tmp.69 = "DIST ";
+        symbol [ _distM %tmp.71 205 34 40 ];
+        %tmp.71 = getv ? :_distM;
+        symbol [ format %tmp.72 205 41 47 ];
+        %tmp.72 = getv function %tmp.71 :format;
+        %tmp.73 = "%.0f";
+        %tmp.74 = invoke %tmp.71 %tmp.72(%tmp.73);
+        %tmp.75 = add %tmp.69 %tmp.74;
+        %tmp.76 = " m";
+        %tmp.77 = add %tmp.75 %tmp.76;
+        lputv %line1.5 %tmp.77;
+        symbol [ line1 %line1.5 205 16 21 ];
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 206 16 ]
+        %tmp.78 = "DRAG ";
+        symbol [ _dragFactor %tmp.80 206 34 45 ];
+        %tmp.80 = getv ? :_dragFactor;
+        symbol [ format %tmp.81 206 46 52 ];
+        %tmp.81 = getv function %tmp.80 :format;
+        %tmp.82 = "%.0f";
+        %tmp.83 = invoke %tmp.80 %tmp.81(%tmp.82);
+        %tmp.84 = add %tmp.78 %tmp.83;
+        lputv %line2.6 %tmp.84;
+        symbol [ line2 %line2.6 206 16 21 ];
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_204_34_207_12_stop:
+        goto @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_204_19_219_12_if_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_204_19_219_12_if_false:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 207 19 ]
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_207_19_219_12_if_stmt:
+        %tmp.85 = lgetv %page.7;
+        symbol [ page %tmp.85 207 23 27 ];
+        %tmp.86 = 2;
+        %tmp.87 = eq %tmp.85 %tmp.86;
+        bf %tmp.87 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_207_19_219_12_if_false;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_207_19_219_12_if_true:
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_207_34_210_12_start:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 208 16 ]
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_208_24_208_94_begin:
+        %tmp.88 = self;
+        symbol [ fresh %tmp.89 208 24 29 ];
+        %tmp.89 = getv function %tmp.88 :fresh;
+        symbol [ _lastPowerRx %tmp.91 208 30 42 ];
+        %tmp.91 = getv ? :_lastPowerRx;
+        %tmp.92 = 5000;
+        %tmp.93 = invoke %tmp.88 %tmp.89(%tmp.91, %tmp.92);
+        bf %tmp.93 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_208_24_208_94_else_false;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_208_24_208_94_true:
+        %tmp.94 = "POWER ";
+        symbol [ _power %tmp.96 208 63 69 ];
+        %tmp.96 = getv ? :_power;
+        symbol [ format %tmp.97 208 70 76 ];
+        %tmp.97 = getv function %tmp.96 :format;
+        %tmp.98 = "%.0f";
+        %tmp.99 = invoke %tmp.96 %tmp.97(%tmp.98);
+        %tmp.100 = add %tmp.94 %tmp.99;
+        %tmp.101 = " W";
+        %tmp.102 = add %tmp.100 %tmp.101;
+        push %tmp.102;
+        goto @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_208_24_208_94_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_208_24_208_94_else_false:
+        %tmp.103 = "POWER --";
+        push %tmp.103;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_208_24_208_94_end:
+        %tmp.104 = phi [%tmp.93 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_208_24_208_94_begin] [%tmp.102 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_208_24_208_94_true] [%tmp.103 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_208_24_208_94_else_false] [%tmp.104 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_208_24_208_94_end];
+        lputv %line1.5 %tmp.104;
+        symbol [ line1 %line1.5 208 16 21 ];
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 209 16 ]
+        %tmp.105 = "EST. POWER ";
+        symbol [ _estimatedPower %tmp.107 209 40 55 ];
+        %tmp.107 = getv ? :_estimatedPower;
+        symbol [ format %tmp.108 209 56 62 ];
+        %tmp.108 = getv function %tmp.107 :format;
+        %tmp.109 = "%.0f";
+        %tmp.110 = invoke %tmp.107 %tmp.108(%tmp.109);
+        %tmp.111 = add %tmp.105 %tmp.110;
+        %tmp.112 = " W";
+        %tmp.113 = add %tmp.111 %tmp.112;
+        lputv %line2.6 %tmp.113;
+        symbol [ line2 %line2.6 209 16 21 ];
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_207_34_210_12_stop:
+        goto @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_207_19_219_12_if_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_207_19_219_12_if_false:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 210 19 ]
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_210_19_219_12_if_stmt:
+        %tmp.114 = lgetv %page.7;
+        symbol [ page %tmp.114 210 23 27 ];
+        %tmp.115 = 3;
+        %tmp.116 = eq %tmp.114 %tmp.115;
+        bf %tmp.116 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_210_19_219_12_if_false;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_210_19_219_12_if_true:
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_210_34_213_12_start:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 211 16 ]
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_211_24_211_98_begin:
+        %tmp.117 = self;
+        symbol [ fresh %tmp.118 211 24 29 ];
+        %tmp.118 = getv function %tmp.117 :fresh;
+        symbol [ _lastStrokeRx %tmp.120 211 30 43 ];
+        %tmp.120 = getv ? :_lastStrokeRx;
+        %tmp.121 = 5000;
+        %tmp.122 = invoke %tmp.117 %tmp.118(%tmp.120, %tmp.121);
+        bf %tmp.122 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_211_24_211_98_else_false;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_211_24_211_98_true:
+        %tmp.123 = "DRIVE ";
+        symbol [ _driveLen %tmp.125 211 64 73 ];
+        %tmp.125 = getv ? :_driveLen;
+        symbol [ format %tmp.126 211 74 80 ];
+        %tmp.126 = getv function %tmp.125 :format;
+        %tmp.127 = "%.2f";
+        %tmp.128 = invoke %tmp.125 %tmp.126(%tmp.127);
+        %tmp.129 = add %tmp.123 %tmp.128;
+        %tmp.130 = " m";
+        %tmp.131 = add %tmp.129 %tmp.130;
+        push %tmp.131;
+        goto @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_211_24_211_98_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_211_24_211_98_else_false:
+        %tmp.132 = "DRIVE --";
+        push %tmp.132;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_211_24_211_98_end:
+        %tmp.133 = phi [%tmp.122 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_211_24_211_98_begin] [%tmp.131 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_211_24_211_98_true] [%tmp.132 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_211_24_211_98_else_false] [%tmp.133 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_211_24_211_98_end];
+        lputv %line1.5 %tmp.133;
+        symbol [ line1 %line1.5 211 16 21 ];
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 212 16 ]
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_212_24_212_98_begin:
+        %tmp.134 = self;
+        symbol [ fresh %tmp.135 212 24 29 ];
+        %tmp.135 = getv function %tmp.134 :fresh;
+        symbol [ _lastStrokeRx %tmp.137 212 30 43 ];
+        %tmp.137 = getv ? :_lastStrokeRx;
+        %tmp.138 = 5000;
+        %tmp.139 = invoke %tmp.134 %tmp.135(%tmp.137, %tmp.138);
+        bf %tmp.139 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_212_24_212_98_else_false;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_212_24_212_98_true:
+        %tmp.140 = "TIME ";
+        symbol [ _driveTime %tmp.142 212 63 73 ];
+        %tmp.142 = getv ? :_driveTime;
+        symbol [ format %tmp.143 212 74 80 ];
+        %tmp.143 = getv function %tmp.142 :format;
+        %tmp.144 = "%.2f";
+        %tmp.145 = invoke %tmp.142 %tmp.143(%tmp.144);
+        %tmp.146 = add %tmp.140 %tmp.145;
+        %tmp.147 = " s";
+        %tmp.148 = add %tmp.146 %tmp.147;
+        push %tmp.148;
+        goto @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_212_24_212_98_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_212_24_212_98_else_false:
+        %tmp.149 = "TIME --";
+        push %tmp.149;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_212_24_212_98_end:
+        %tmp.150 = phi [%tmp.139 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_212_24_212_98_begin] [%tmp.148 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_212_24_212_98_true] [%tmp.149 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_212_24_212_98_else_false] [%tmp.150 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_212_24_212_98_end];
+        lputv %line2.6 %tmp.150;
+        symbol [ line2 %line2.6 212 16 21 ];
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_210_34_213_12_stop:
+        goto @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_210_19_219_12_if_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_210_19_219_12_if_false:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 213 19 ]
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_213_19_219_12_if_stmt:
+        %tmp.151 = lgetv %page.7;
+        symbol [ page %tmp.151 213 23 27 ];
+        %tmp.152 = 4;
+        %tmp.153 = eq %tmp.151 %tmp.152;
+        bf %tmp.153 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_213_19_219_12_if_else_false;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_213_19_219_12_if_true:
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_213_34_216_12_start:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 214 16 ]
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_214_24_214_94_begin:
+        %tmp.154 = self;
+        symbol [ fresh %tmp.155 214 24 29 ];
+        %tmp.155 = getv function %tmp.154 :fresh;
+        symbol [ _lastStrokeRx %tmp.157 214 30 43 ];
+        %tmp.157 = getv ? :_lastStrokeRx;
+        %tmp.158 = 5000;
+        %tmp.159 = invoke %tmp.154 %tmp.155(%tmp.157, %tmp.158);
+        bf %tmp.159 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_214_24_214_94_else_false;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_214_24_214_94_true:
+        %tmp.160 = "PEAK ";
+        symbol [ _peakN %tmp.162 214 63 69 ];
+        %tmp.162 = getv ? :_peakN;
+        symbol [ format %tmp.163 214 70 76 ];
+        %tmp.163 = getv function %tmp.162 :format;
+        %tmp.164 = "%.0f";
+        %tmp.165 = invoke %tmp.162 %tmp.163(%tmp.164);
+        %tmp.166 = add %tmp.160 %tmp.165;
+        %tmp.167 = " N";
+        %tmp.168 = add %tmp.166 %tmp.167;
+        push %tmp.168;
+        goto @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_214_24_214_94_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_214_24_214_94_else_false:
+        %tmp.169 = "PEAK --";
+        push %tmp.169;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_214_24_214_94_end:
+        %tmp.170 = phi [%tmp.159 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_214_24_214_94_begin] [%tmp.168 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_214_24_214_94_true] [%tmp.169 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_214_24_214_94_else_false] [%tmp.170 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_214_24_214_94_end];
+        lputv %line1.5 %tmp.170;
+        symbol [ line1 %line1.5 214 16 21 ];
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 215 16 ]
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_215_24_215_92_begin:
+        %tmp.171 = self;
+        symbol [ fresh %tmp.172 215 24 29 ];
+        %tmp.172 = getv function %tmp.171 :fresh;
+        symbol [ _lastStrokeRx %tmp.174 215 30 43 ];
+        %tmp.174 = getv ? :_lastStrokeRx;
+        %tmp.175 = 5000;
+        %tmp.176 = invoke %tmp.171 %tmp.172(%tmp.174, %tmp.175);
+        bf %tmp.176 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_215_24_215_92_else_false;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_215_24_215_92_true:
+        %tmp.177 = "AVG ";
+        symbol [ _avgN %tmp.179 215 62 67 ];
+        %tmp.179 = getv ? :_avgN;
+        symbol [ format %tmp.180 215 68 74 ];
+        %tmp.180 = getv function %tmp.179 :format;
+        %tmp.181 = "%.0f";
+        %tmp.182 = invoke %tmp.179 %tmp.180(%tmp.181);
+        %tmp.183 = add %tmp.177 %tmp.182;
+        %tmp.184 = " N";
+        %tmp.185 = add %tmp.183 %tmp.184;
+        push %tmp.185;
+        goto @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_215_24_215_92_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_215_24_215_92_else_false:
+        %tmp.186 = "AVG --";
+        push %tmp.186;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_215_24_215_92_end:
+        %tmp.187 = phi [%tmp.176 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_215_24_215_92_begin] [%tmp.185 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_215_24_215_92_true] [%tmp.186 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_215_24_215_92_else_false] [%tmp.187 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_215_24_215_92_end];
+        lputv %line2.6 %tmp.187;
+        symbol [ line2 %line2.6 215 16 21 ];
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_213_34_216_12_stop:
+        goto @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_213_19_219_12_if_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_213_19_219_12_if_else_false:
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_216_19_219_12_start:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 217 16 ]
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_217_24_217_94_begin:
+        %tmp.188 = self;
+        symbol [ fresh %tmp.189 217 24 29 ];
+        %tmp.189 = getv function %tmp.188 :fresh;
+        symbol [ _lastStrokeRx %tmp.191 217 30 43 ];
+        %tmp.191 = getv ? :_lastStrokeRx;
+        %tmp.192 = 5000;
+        %tmp.193 = invoke %tmp.188 %tmp.189(%tmp.191, %tmp.192);
+        bf %tmp.193 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_217_24_217_94_else_false;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_217_24_217_94_true:
+        %tmp.194 = "WORK ";
+        symbol [ _workJ %tmp.196 217 63 69 ];
+        %tmp.196 = getv ? :_workJ;
+        symbol [ format %tmp.197 217 70 76 ];
+        %tmp.197 = getv function %tmp.196 :format;
+        %tmp.198 = "%.1f";
+        %tmp.199 = invoke %tmp.196 %tmp.197(%tmp.198);
+        %tmp.200 = add %tmp.194 %tmp.199;
+        %tmp.201 = " J";
+        %tmp.202 = add %tmp.200 %tmp.201;
+        push %tmp.202;
+        goto @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_217_24_217_94_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_217_24_217_94_else_false:
+        %tmp.203 = "WORK --";
+        push %tmp.203;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_217_24_217_94_end:
+        %tmp.204 = phi [%tmp.193 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_217_24_217_94_begin] [%tmp.202 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_217_24_217_94_true] [%tmp.203 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_217_24_217_94_else_false] [%tmp.204 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_217_24_217_94_end];
+        lputv %line1.5 %tmp.204;
+        symbol [ line1 %line1.5 217 16 21 ];
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 218 16 ]
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_218_24_218_90_begin:
+        %tmp.205 = self;
+        symbol [ fresh %tmp.206 218 24 29 ];
+        %tmp.206 = getv function %tmp.205 :fresh;
+        symbol [ _lastStrokeRx %tmp.208 218 30 43 ];
+        %tmp.208 = getv ? :_lastStrokeRx;
+        %tmp.209 = 5000;
+        %tmp.210 = invoke %tmp.205 %tmp.206(%tmp.208, %tmp.209);
+        bf %tmp.210 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_218_24_218_90_else_false;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_218_24_218_90_true:
+        %tmp.211 = "STROKES ";
+        symbol [ _count %tmp.213 218 66 72 ];
+        %tmp.213 = getv ? :_count;
+        symbol [ format %tmp.214 218 73 79 ];
+        %tmp.214 = getv function %tmp.213 :format;
+        %tmp.215 = "%.0f";
+        %tmp.216 = invoke %tmp.213 %tmp.214(%tmp.215);
+        %tmp.217 = add %tmp.211 %tmp.216;
+        push %tmp.217;
+        goto @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_218_24_218_90_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_218_24_218_90_else_false:
+        %tmp.218 = "STROKES --";
+        push %tmp.218;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_218_24_218_90_end:
+        %tmp.219 = phi [%tmp.210 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_218_24_218_90_begin] [%tmp.217 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_218_24_218_90_true] [%tmp.218 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_218_24_218_90_else_false] [%tmp.219 @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_218_24_218_90_end];
+        lputv %line2.6 %tmp.219;
+        symbol [ line2 %line2.6 218 16 21 ];
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_216_19_219_12_stop:
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_213_19_219_12_if_end:
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_210_19_219_12_if_end:
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_207_19_219_12_if_end:
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_204_19_219_12_if_end:
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_201_12_219_12_if_end:
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_199_34_220_8_stop:
+        goto @_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_199_8_220_8_if_end;
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_199_8_220_8_if_end:
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 222 8 ]
+        [ "_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_189_26_225_4_start" "_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_189_26_225_4_stop" ]
+        %just.8 = local;
+        symbol [ just %just.8 222 12 16 ];
+        symbol [ Graphics %tmp.220 222 19 27 ];
+        %tmp.220 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.221 222 28 47 ];
+        %tmp.221 = getv %tmp.220 :TEXT_JUSTIFY_CENTER;
+        symbol [ Graphics %tmp.222 222 50 58 ];
+        %tmp.222 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_VCENTER %tmp.223 222 59 79 ];
+        %tmp.223 = getv %tmp.222 :TEXT_JUSTIFY_VCENTER;
+        %tmp.224 = bitor %tmp.221 %tmp.223;
+        lputv %just.8 %tmp.224;
+        symbol [ just %just.8 222 12 16 ];
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 223 8 ]
+        %tmp.225 = lgetv %dc;
+        symbol [ dc %tmp.225 223 8 10 ];
+        symbol [ drawText %tmp.226 223 11 19 ];
+        %tmp.226 = getv function %tmp.225 :drawText;
+        %tmp.227 = lgetv %w.3;
+        symbol [ w %tmp.227 223 20 21 ];
+        %tmp.228 = 2;
+        %tmp.229 = div %tmp.227 %tmp.228;
+        %tmp.230 = lgetv %h.4;
+        symbol [ h %tmp.230 223 27 28 ];
+        %tmp.231 = 0.30;
+        %tmp.232 = mul %tmp.230 %tmp.231;
+        symbol [ Graphics %tmp.233 223 37 45 ];
+        %tmp.233 = getm $.Toybox.Graphics;
+        symbol [ FONT_SMALL %tmp.234 223 46 56 ];
+        %tmp.234 = getv %tmp.233 :FONT_SMALL;
+        %tmp.235 = lgetv %line1.5;
+        symbol [ line1 %tmp.235 223 58 63 ];
+        %tmp.236 = lgetv %just.8;
+        symbol [ just %tmp.236 223 65 69 ];
+        invoke %tmp.225 %tmp.226(%tmp.229, %tmp.232, %tmp.234, %tmp.235, %tmp.236);
+[ "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc" 224 8 ]
+        %tmp.237 = lgetv %dc;
+        symbol [ dc %tmp.237 224 8 10 ];
+        symbol [ drawText %tmp.238 224 11 19 ];
+        %tmp.238 = getv function %tmp.237 :drawText;
+        %tmp.239 = lgetv %w.3;
+        symbol [ w %tmp.239 224 20 21 ];
+        %tmp.240 = 2;
+        %tmp.241 = div %tmp.239 %tmp.240;
+        %tmp.242 = lgetv %h.4;
+        symbol [ h %tmp.242 224 27 28 ];
+        %tmp.243 = 0.70;
+        %tmp.244 = mul %tmp.242 %tmp.243;
+        symbol [ Graphics %tmp.245 224 37 45 ];
+        %tmp.245 = getm $.Toybox.Graphics;
+        symbol [ FONT_MEDIUM %tmp.246 224 46 57 ];
+        %tmp.246 = getv %tmp.245 :FONT_MEDIUM;
+        %tmp.247 = lgetv %line2.6;
+        symbol [ line2 %tmp.247 224 59 64 ];
+        %tmp.248 = lgetv %just.8;
+        symbol [ just %tmp.248 224 66 70 ];
+        invoke %tmp.237 %tmp.238(%tmp.241, %tmp.244, %tmp.246, %tmp.247, %tmp.248);
+_Users_davidsiegfried_Documents_Code_pm5_skierg_datafield_source_Pm5FieldView_mc_189_26_225_4_stop:
+    }
+}
+[ @file = "/Users/davidsiegfried/Documents/Code/pm5-skierg-datafield/source/Pm5FieldView.mc"; @line = 1; ]
+<init> {
+}
