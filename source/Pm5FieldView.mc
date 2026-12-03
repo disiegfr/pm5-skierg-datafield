@@ -13,7 +13,6 @@ class Pm5FieldView extends WatchUi.DataField {
     private var _distField;
     private var _dragFactorField;
     private var _workField;
-    private var _countField;
     private var _powerField;
     private var _estimatedPowerField;
 
@@ -69,8 +68,6 @@ class Pm5FieldView extends WatchUi.DataField {
         _distField = createField("ski_distance", 2, f, {:mesgType => rec, :units => "m"});
         _dragFactorField = createField("ski_drag_factor", 16, f, {:mesgType => rec, :units => "factor"});
         _workField = createField("ski_work_per_stroke", 7, f, {:mesgType => rec, :units => "J"});
-        _countField = createField("ski_stroke_count", 9, FitContributor.DATA_TYPE_UINT32,
-            {:mesgType => rec, :units => "strokes"});
         _powerField = createField("ski_stroke_power", 8, f, {:mesgType => rec, :units => "W"});
         _estimatedPowerField = createField("ski_estimated_power", 14, f, {:mesgType => rec, :units => "W"});
 
@@ -168,7 +165,6 @@ class Pm5FieldView extends WatchUi.DataField {
 
         if (fresh(_lastStrokeRx, 5000)) {
             _workField.setData(_workJ);
-            _countField.setData(_count);
         }
         if (fresh(_lastPowerRx, 5000)) {
             _powerField.setData(_power);
